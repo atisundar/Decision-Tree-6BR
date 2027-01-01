@@ -1,0 +1,1786 @@
+{
+  "version": 7,
+  "name": "Decision Tree 5BR",
+  "training_count": 29207,
+  "training_counts": {
+    "CHAT": 1715,
+    "ACTION": 2243,
+    "WEB": 1230,
+    "MATH": 14909,
+    "CODING": 6063,
+    "UNKNOWN": 3047
+  },
+  "weights_count": 39894,
+  "feature_count": 6648,
+  "bytes": 1022560,
+  "algorithm": "LinearSVC binary token unigram/bigram with numeric generalization and separate guarded action/rejection",
+  "raw": {
+    "count": 600000000,
+    "correct": 532443160,
+    "accuracy": 0.8874052666666666,
+    "per_category": {
+      "CHAT": {
+        "count": 100000000,
+        "correct": 94112768,
+        "precision": 0.8426562145867711,
+        "recall": 0.94112768,
+        "f1": 0.8891739528294668,
+        "false_positives": 17573073,
+        "false_negatives": 5887232,
+        "predicted_count": 111685841
+      },
+      "ACTION": {
+        "count": 100000000,
+        "correct": 77238623,
+        "precision": 0.7751366862606931,
+        "recall": 0.77238623,
+        "f1": 0.7737590138984833,
+        "false_positives": 22406542,
+        "false_negatives": 22761377,
+        "predicted_count": 99645165
+      },
+      "WEB": {
+        "count": 100000000,
+        "correct": 94707271,
+        "precision": 0.908503946532652,
+        "recall": 0.94707271,
+        "f1": 0.927387496128736,
+        "false_positives": 9538034,
+        "false_negatives": 5292729,
+        "predicted_count": 104245305
+      },
+      "MATH": {
+        "count": 100000000,
+        "correct": 100000000,
+        "precision": 0.923192003931247,
+        "recall": 1.0,
+        "f1": 0.9600622320019281,
+        "false_positives": 8319829,
+        "false_negatives": 0,
+        "predicted_count": 108319829
+      },
+      "CODING": {
+        "count": 100000000,
+        "correct": 97756008,
+        "precision": 0.9270441553818661,
+        "recall": 0.97756008,
+        "f1": 0.9516321993444811,
+        "false_positives": 7693131,
+        "false_negatives": 2243992,
+        "predicted_count": 105449139
+      },
+      "UNKNOWN": {
+        "count": 100000000,
+        "correct": 68628490,
+        "precision": 0.9713220720240336,
+        "recall": 0.6862849,
+        "f1": 0.8042964132237514,
+        "false_positives": 2026231,
+        "false_negatives": 31371510,
+        "predicted_count": 70654721
+      }
+    },
+    "confusion_matrix": [
+      [
+        94112768,
+        2718705,
+        2601123,
+        7290,
+        560114,
+        0
+      ],
+      [
+        7917824,
+        77238623,
+        4605315,
+        8077858,
+        898582,
+        1261798
+      ],
+      [
+        226918,
+        93997,
+        94707271,
+        0,
+        4971814,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        100000000,
+        0,
+        0
+      ],
+      [
+        30869,
+        646512,
+        749585,
+        52593,
+        97756008,
+        764433
+      ],
+      [
+        9397462,
+        18947328,
+        1582011,
+        182088,
+        1262621,
+        68628490
+      ]
+    ],
+    "macro_f1": 0.8843852179044744,
+    "by_language": {
+      "EN": {
+        "count": 200000004,
+        "correct": 184177745,
+        "accuracy": 0.9208887065822259,
+        "confusion_matrix": [
+          [
+            31797247,
+            909319,
+            619555,
+            0,
+            7213,
+            0
+          ],
+          [
+            824,
+            32255723,
+            142359,
+            506880,
+            3564,
+            423984
+          ],
+          [
+            118110,
+            93997,
+            33121227,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333334,
+            0,
+            0
+          ],
+          [
+            0,
+            138733,
+            18269,
+            0,
+            33176332,
+            0
+          ],
+          [
+            3167401,
+            8490246,
+            664667,
+            0,
+            517138,
+            20493882
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9539173909216522,
+          "ACTION": 0.9676716706465666,
+          "WEB": 0.9936367901272642,
+          "MATH": 1.0,
+          "CODING": 0.9952899400942012,
+          "UNKNOWN": 0.614816447703671
+        }
+      },
+      "HI": {
+        "count": 199999998,
+        "correct": 163897029,
+        "accuracy": 0.8194851531948515,
+        "confusion_matrix": [
+          [
+            30062936,
+            1255602,
+            1738261,
+            7290,
+            269244,
+            0
+          ],
+          [
+            5237244,
+            18628165,
+            4462956,
+            3785482,
+            381672,
+            837814
+          ],
+          [
+            25098,
+            0,
+            28406744,
+            0,
+            4901491,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333333,
+            0,
+            0
+          ],
+          [
+            30711,
+            495377,
+            659961,
+            52593,
+            31358178,
+            736513
+          ],
+          [
+            3129110,
+            6590822,
+            917344,
+            182088,
+            406296,
+            22107673
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9018880890188808,
+          "ACTION": 0.5588449555884496,
+          "WEB": 0.8522023285220233,
+          "MATH": 1.0,
+          "CODING": 0.9407453494074535,
+          "UNKNOWN": 0.663230196632302
+        }
+      },
+      "HINGLISH": {
+        "count": 199999998,
+        "correct": 184368386,
+        "accuracy": 0.9218419392184194,
+        "confusion_matrix": [
+          [
+            32252585,
+            553784,
+            243307,
+            0,
+            283657,
+            0
+          ],
+          [
+            2679756,
+            26354735,
+            0,
+            3785496,
+            513346,
+            0
+          ],
+          [
+            83710,
+            0,
+            33179300,
+            0,
+            70323,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333333,
+            0,
+            0
+          ],
+          [
+            158,
+            12402,
+            71355,
+            0,
+            33221498,
+            27920
+          ],
+          [
+            3100951,
+            3866260,
+            0,
+            0,
+            339187,
+            26026935
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9675775596757756,
+          "ACTION": 0.7906420579064206,
+          "WEB": 0.9953790099537901,
+          "MATH": 1.0,
+          "CODING": 0.9966449499664495,
+          "UNKNOWN": 0.7808080578080806
+        }
+      }
+    }
+  },
+  "guarded": {
+    "count": 600000000,
+    "correct": 583589513,
+    "accuracy": 0.9726491883333334,
+    "per_category": {
+      "CHAT": {
+        "count": 100000000,
+        "correct": 96438410,
+        "precision": 0.976305058125124,
+        "recall": 0.9643841,
+        "f1": 0.9703079659753949,
+        "false_positives": 2340562,
+        "false_negatives": 3561590,
+        "predicted_count": 98778972
+      },
+      "ACTION": {
+        "count": 100000000,
+        "correct": 88433224,
+        "precision": 0.9986379585264278,
+        "recall": 0.88433224,
+        "f1": 0.9380156345584438,
+        "false_positives": 120614,
+        "false_negatives": 11566776,
+        "predicted_count": 88553838
+      },
+      "WEB": {
+        "count": 100000000,
+        "correct": 100000000,
+        "precision": 0.9850401654560146,
+        "recall": 1.0,
+        "f1": 0.9924637119166057,
+        "false_positives": 1518703,
+        "false_negatives": 0,
+        "predicted_count": 101518703
+      },
+      "MATH": {
+        "count": 100000000,
+        "correct": 100000000,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "predicted_count": 100000000
+      },
+      "CODING": {
+        "count": 100000000,
+        "correct": 99758773,
+        "precision": 0.9993921525192165,
+        "recall": 0.99758773,
+        "f1": 0.9984891260434271,
+        "false_positives": 60675,
+        "false_negatives": 241227,
+        "predicted_count": 99819448
+      },
+      "UNKNOWN": {
+        "count": 100000000,
+        "correct": 98959106,
+        "precision": 0.8888885315896781,
+        "recall": 0.98959106,
+        "f1": 0.9365405385674421,
+        "false_positives": 12369933,
+        "false_negatives": 1040894,
+        "predicted_count": 111329039
+      }
+    },
+    "confusion_matrix": [
+      [
+        96438410,
+        0,
+        1398090,
+        0,
+        60535,
+        2102965
+      ],
+      [
+        1299668,
+        88433224,
+        0,
+        0,
+        140,
+        10266968
+      ],
+      [
+        0,
+        0,
+        100000000,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        100000000,
+        0,
+        0
+      ],
+      [
+        0,
+        120614,
+        120613,
+        0,
+        99758773,
+        0
+      ],
+      [
+        1040894,
+        0,
+        0,
+        0,
+        0,
+        98959106
+      ]
+    ],
+    "macro_f1": 0.9726361628435524,
+    "by_language": {
+      "EN": {
+        "count": 200000004,
+        "correct": 192291163,
+        "accuracy": 0.9614557957708841,
+        "confusion_matrix": [
+          [
+            32398590,
+            0,
+            220752,
+            0,
+            0,
+            713992
+          ],
+          [
+            0,
+            27760250,
+            0,
+            0,
+            20,
+            5573064
+          ],
+          [
+            0,
+            0,
+            33333334,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333334,
+            0,
+            0
+          ],
+          [
+            0,
+            120614,
+            120613,
+            0,
+            33092107,
+            0
+          ],
+          [
+            959786,
+            0,
+            0,
+            0,
+            0,
+            32373548
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9719576805608464,
+          "ACTION": 0.8328074833438504,
+          "WEB": 1.0,
+          "MATH": 1.0,
+          "CODING": 0.9927631901447362,
+          "UNKNOWN": 0.9712064205758716
+        }
+      },
+      "HI": {
+        "count": 199999998,
+        "correct": 194584140,
+        "accuracy": 0.9729207097292071,
+        "confusion_matrix": [
+          [
+            31468620,
+            0,
+            588668,
+            0,
+            0,
+            1276045
+          ],
+          [
+            1296077,
+            29863296,
+            0,
+            0,
+            0,
+            2173960
+          ],
+          [
+            0,
+            0,
+            33333333,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333333,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            33333333,
+            0
+          ],
+          [
+            81108,
+            0,
+            0,
+            0,
+            0,
+            33252225
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9440586094405861,
+          "ACTION": 0.8958988889589888,
+          "WEB": 1.0,
+          "MATH": 1.0,
+          "CODING": 1.0,
+          "UNKNOWN": 0.9975667599756676
+        }
+      },
+      "HINGLISH": {
+        "count": 199999998,
+        "correct": 196714210,
+        "accuracy": 0.9835710598357106,
+        "confusion_matrix": [
+          [
+            32571200,
+            0,
+            588670,
+            0,
+            60535,
+            112928
+          ],
+          [
+            3591,
+            30809678,
+            0,
+            0,
+            120,
+            2519944
+          ],
+          [
+            0,
+            0,
+            33333333,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            33333333,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            33333333,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            33333333
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9771360097713601,
+          "ACTION": 0.9242903492429035,
+          "WEB": 1.0,
+          "MATH": 1.0,
+          "CODING": 1.0,
+          "UNKNOWN": 1.0
+        }
+      }
+    }
+  },
+  "unique_count": 600000000,
+  "duplicate_count": 0,
+  "unique_count_method": "Mathematical injection proof from frozen normalized globally unique base strings + unique context pools and reserved separators, marker absent prior V2–V6 training & V3–V6 evaluated records. No full-string hash sort needed. All 600M tuples individually evaluated, no duplicate or multiplier-only scoring. Composed sparse features exactly equal to ordinary full string tokenization; audited on sampled cases.",
+  "canonical_full_string_checks": 61794,
+  "worker_compute_seconds_sum": 129.6207,
+  "worker_compute_seconds_max": 23.2776,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          31797247,
+          909319,
+          619555,
+          0,
+          7213,
+          0
+        ],
+        [
+          30062936,
+          1255602,
+          1738261,
+          7290,
+          269244,
+          0
+        ],
+        [
+          32252585,
+          553784,
+          243307,
+          0,
+          283657,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          32398590,
+          0,
+          220752,
+          0,
+          0,
+          713992
+        ],
+        [
+          31468620,
+          0,
+          588668,
+          0,
+          0,
+          1276045
+        ],
+        [
+          32571200,
+          0,
+          588670,
+          0,
+          60535,
+          112928
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 20.7306
+    },
+    {
+      "label": "ACTION",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          824,
+          32255723,
+          142359,
+          506880,
+          3564,
+          423984
+        ],
+        [
+          5237244,
+          18628165,
+          4462956,
+          3785482,
+          381672,
+          837814
+        ],
+        [
+          2679756,
+          26354735,
+          0,
+          3785496,
+          513346,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          27760250,
+          0,
+          0,
+          20,
+          5573064
+        ],
+        [
+          1296077,
+          29863296,
+          0,
+          0,
+          0,
+          2173960
+        ],
+        [
+          3591,
+          30809678,
+          0,
+          0,
+          120,
+          2519944
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 20.7249
+    },
+    {
+      "label": "WEB",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          118110,
+          93997,
+          33121227,
+          0,
+          0,
+          0
+        ],
+        [
+          25098,
+          0,
+          28406744,
+          0,
+          4901491,
+          0
+        ],
+        [
+          83710,
+          0,
+          33179300,
+          0,
+          70323,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          33333334,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          33333333,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          33333333,
+          0,
+          0,
+          0
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 22.7744
+    },
+    {
+      "label": "MATH",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          0,
+          0,
+          0,
+          33333334,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33333333,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33333333,
+          0,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          0,
+          33333334,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33333333,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33333333,
+          0,
+          0
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 21.7485
+    },
+    {
+      "label": "CODING",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          0,
+          138733,
+          18269,
+          0,
+          33176332,
+          0
+        ],
+        [
+          30711,
+          495377,
+          659961,
+          52593,
+          31358178,
+          736513
+        ],
+        [
+          158,
+          12402,
+          71355,
+          0,
+          33221498,
+          27920
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          120614,
+          120613,
+          0,
+          33092107,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33333333,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33333333,
+          0
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 23.2776
+    },
+    {
+      "label": "UNKNOWN",
+      "completed": 100000000,
+      "target": 100000000,
+      "rawByLanguage": [
+        [
+          3167401,
+          8490246,
+          664667,
+          0,
+          517138,
+          20493882
+        ],
+        [
+          3129110,
+          6590822,
+          917344,
+          182088,
+          406296,
+          22107673
+        ],
+        [
+          3100951,
+          3866260,
+          0,
+          0,
+          339187,
+          26026935
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          959786,
+          0,
+          0,
+          0,
+          0,
+          32373548
+        ],
+        [
+          81108,
+          0,
+          0,
+          0,
+          0,
+          33252225
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          33333333
+        ]
+      ],
+      "canonicalChecks": 10299,
+      "computeSeconds": 20.3647
+    }
+  ],
+  "grammar": {
+    "format": "normalized base + space + ⟪context1 | context2 | context3⟫",
+    "proof": "base unique globally, each context pool unique and separator-free; mixed-radix index maps bijectively to a unique base/context tuple; marker absent prior sets by scan",
+    "context_not_label": "same language-specific pools reused for all categories; no category or numeric case ID embedded",
+    "note": "Unique normalized strings, NOT independent semantic ideas. Context combinations are intentionally correlated synthetic stress variants. No human speech or phone actions.",
+    "groups": {
+      "CHAT/EN": {
+        "unique_base_count": 453,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "6670ba3639398ea0bcafff18c34f7097bedb1e74f868ebd12c1765127ab2455a"
+      },
+      "ACTION/EN": {
+        "unique_base_count": 317,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "d98133342d82aeb99f55a5a4d4fbf582c35efa38c0625c18b1ab0d1dfe8f9c79"
+      },
+      "WEB/EN": {
+        "unique_base_count": 2048,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "b74a2c388c205ab9f135b87676aa61e7caa36ff9fd45504407c6ba6822754adb"
+      },
+      "MATH/EN": {
+        "unique_base_count": 6000,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "a4e7f89624d86c689a7f065726e1f3855023ee11a761b9c4977850dc3e92d892"
+      },
+      "CODING/EN": {
+        "unique_base_count": 3040,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "fc3b4e6c346f23cb9e0dcf463bc6cff7f2f22a8c9f3143f2441e6411df4c9235"
+      },
+      "UNKNOWN/EN": {
+        "unique_base_count": 896,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "81b6d3825b1204279a0ac3982022b6896d49564d3e0ef041aeb0a33a0e92692c"
+      },
+      "CHAT/HI": {
+        "unique_base_count": 453,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "de4a8a87edee4217f0da5471cb9713e6801ed5f695e36b16b69a866914d9e07b"
+      },
+      "ACTION/HI": {
+        "unique_base_count": 317,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "f16728f09c211d0af980591b6b8395733ac894433c3c36421b6b46262cd94721"
+      },
+      "WEB/HI": {
+        "unique_base_count": 2048,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "ccaeda86af5065707a4086eca477bec5fb8a8483850aff7cf1a4d75e90ae70ac"
+      },
+      "MATH/HI": {
+        "unique_base_count": 6000,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "aef333c331f7486203c6a991f7567a7cbe5b207efd7e294a63f6dfbc253864fb"
+      },
+      "CODING/HI": {
+        "unique_base_count": 3040,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "a107f116ebc0162a91ea9281acda8611c7e0c6bd77ee7c2cc2ed8c37dea319d2"
+      },
+      "UNKNOWN/HI": {
+        "unique_base_count": 896,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "e8354ab51191e2bc3fd54a6aecec100cfccf81e28c5e9a4ffb4e4cca62dd16fe"
+      },
+      "CHAT/HINGLISH": {
+        "unique_base_count": 453,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "e54e47320ff60680c49c94ede4e597d73bee1fcc66bf1d142380242b6db8479e"
+      },
+      "ACTION/HINGLISH": {
+        "unique_base_count": 317,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "084931291d466efc7a34e7f07fd51fb7d74f80b251e57c1bc7770fab8d555367"
+      },
+      "WEB/HINGLISH": {
+        "unique_base_count": 2048,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "f7f12db6671a3978f87008045fa50d257a2e2f23b98767a85d496ecf6e01d910"
+      },
+      "MATH/HINGLISH": {
+        "unique_base_count": 6000,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "eee14f24ea6e72db66f3d0b3b2c4516a6038a04f1cdd19595a14a8aadaeaa515"
+      },
+      "CODING/HINGLISH": {
+        "unique_base_count": 3040,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "29da354d0dd77b7773aa42c4b9d63920e809cb6a2b53545a11b08d558d6679f6"
+      },
+      "UNKNOWN/HINGLISH": {
+        "unique_base_count": 896,
+        "context_pool_sizes": [
+          100,
+          100,
+          100
+        ],
+        "sha256": "0572a364aa6dc3921d166712c65fd5e9202cebcf91fb8d2468f2a3a2e023505a"
+      }
+    }
+  },
+  "representative_guarded_errors": [
+    {
+      "index": 140,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "WEB",
+      "text": "how does web search work in general? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 141,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "what does web search mean in everyday life? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 223,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "WEB",
+      "text": "would you say web search is useful? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 268,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave flashlight unchanged, no action. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 305,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave always on display unchanged, no action. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 485,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave bluetooth unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 489,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave nfc unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 520,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave auto rotate unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 525,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave sound unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 537,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave silent mode unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 547,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave location unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 593,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "how does web search work in general? ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 594,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "what does web search mean in everyday life? ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 600,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave screen recorder unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 617,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave eye comfort unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 620,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave do not disturb unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 638,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave battery protection unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 643,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave battery saver unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 676,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "WEB",
+      "text": "would you say web search is useful? ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 696,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please leave wi-fi unchanged, no action. ⟪busy environment / at home | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 4,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "go to the photos app. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 5,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "deactivate reading mode on this phone. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 6,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch maps for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 7,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "activate reading mode on this phone. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 10,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch notes for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 11,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch email for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 19,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch music for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 29,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "disable location on the device. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 31,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you switch off mobile data? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 42,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "go to the music app. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 47,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "toggle location on now. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 60,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "activate location on this phone. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 63,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "go to the documents app. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 69,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you switch off nfc? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 71,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch youtube for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 77,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please switch reading mode on. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 89,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "go to the calculator app. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 91,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you switch off quick share? ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 92,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "launch voice recorder for me. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 95,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "go to the email app. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 684,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in swift code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 735,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in ruby code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 954,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in c# code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1002,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in c# code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1129,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in r code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1221,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in css code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1703,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in bash code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1765,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in ruby code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1776,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in css code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1847,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in lua code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1857,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in r code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1880,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in dart code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2026,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in dart code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2294,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in html code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2302,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in bash code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2539,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in swift code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2633,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in go code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2723,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in html code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2735,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "ACTION",
+      "text": "implement a dark mode switch in go code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 2937,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "implement web search in php code. ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 105,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, ah ah ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 114,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, huh ah ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 151,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, mm huh ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 173,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, mm eh ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 215,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, ah mm ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 231,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, huh err ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 234,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, err ah ⟪busy environment / at a desk | clear wording / attentive | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000041,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, ah ah ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000050,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, huh ah ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000087,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, mm huh ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000109,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, mm eh ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000151,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, ah mm ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000167,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, huh err ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000170,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, err ah ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000194,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, err mm ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000233,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, mm ah ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    },
+    {
+      "index": 1000236,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i cannot identify the thing i mean, ah eh ⟪casual exchange / in a study space | concise phrasing / calm | afternoon / comfortable pace⟫"
+    }
+  ],
+  "limitations": "Unique normalized strings, not unique semantic ideas: highly correlated neutral context combinations around independent templates; no human recordings, real actions, device tests or external data. V7 is a newly designed holdout distribution, so cross-version differences are not strictly apples-to-apples. Scoring uses frozen C++ implementation, not yet Android-equivalent. Report exact metrics; never claim real-world perfection. Model fitting and guard fixes are from V6 development material, not from V7 evaluation results."
+}

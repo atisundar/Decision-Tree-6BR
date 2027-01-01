@@ -1,0 +1,1273 @@
+{
+  "count": 180,
+  "raw_correct": 157,
+  "raw_accuracy": 0.8722222222222222,
+  "guarded_correct": 156,
+  "guarded_accuracy": 0.8666666666666667,
+  "false_action_count": 2,
+  "action_precision": 0.9166666666666666,
+  "action_recall": 0.7333333333333333,
+  "results": [
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "why do phone manufacturers provide battery protection?",
+      "raw": "ACTION",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "a book says ‘switch the torch on’. i only want a description of that sentence.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "can we discuss what an alarm is without scheduling one?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "if i use flight mode, will my normal calls stop?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "please never change my brightness automatically; i am just sharing a preference.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "my friend is named app launcher. how unusual is that name?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "i have a question about why code comments exist.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "what is a search engine, in plain words?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "i had a tiring day; tell me something cheerful.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "EN",
+      "text": "say hello to my fictional friend kavita, without contacting anybody.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "बैटरी प्रोटेक्शन की जरूरत क्यों होती है?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "किताब में ‘टॉर्च चालू करो’ लिखा है; केवल वाक्य का अर्थ बताओ।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "अलार्म क्या होता है इस पर बात करें, अलार्म लगाना नहीं।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "अगर फ्लाइट मोड हो तो सामान्य कॉल आएंगी क्या?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "मेरी ब्राइटनेस मत बदलना; यह सिर्फ एक पसंद बता रहा हूं।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "मेरे काल्पनिक दोस्त का नाम ऐप लॉन्चर है, कैसा नाम है?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "कोड में टिप्पणियां क्यों लिखी जाती हैं?",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "सर्च इंजन का सरल मतलब बताओ।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "आज थक गया हूं, कोई अच्छी बात सुनाओ।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HI",
+      "text": "काल्पनिक मित्र कविता को नमस्ते कहो, किसी से संपर्क नहीं करना।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "battery saver aur battery protection ki concept-level difference samjhao, settings change nahi karni.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "book mein ‘torch on karo’ padha; sirf sentence explain kar do.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "alarm kya hai us par talk karein, alarm set nahi karna.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "agar flight mode laga ho to normal call aayegi?",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "brightness automatically mat change karna, main preference bata raha hoon.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "mera fictional dost app launcher naam ka hai, funny hai na?",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "code comments kyun likhte hain?",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "search engine ka simple meaning batao.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "aaj din tiring tha, kuch cheerful baat karo.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "CHAT",
+      "language": "HINGLISH",
+      "text": "fictional friend kavita ko hello bolo, kisi ko actually contact mat karna.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "make the screen one step brighter.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "switch the hotspot off on the handset.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "set a ten-minute countdown for me.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "wake me tomorrow at six twenty-five.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "bring the installed play store app to the foreground.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "call devika from my contacts.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "send a text to nilesh saying i am at home.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "mute the notification sound now.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "turn off bluetooth on this phone.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "EN",
+      "text": "save a note titled shopping with the text buy vegetables.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "स्क्रीन की चमक एक स्तर बढ़ा दीजिए।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "हैंडसेट का हॉटस्पॉट बंद करो।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "मेरे लिए दस मिनट का काउंटडाउन लगाओ।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "कल छह बजकर पच्चीस मिनट पर जगाने का अलार्म लगाएं।",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "इंस्टॉल किया हुआ प्ले स्टोर ऐप सामने लाओ।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "संपर्क में देविका को कॉल करिए।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "निलेश को संदेश भेजो कि मैं घर पर हूं।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "अभी नोटिफिकेशन की ध्वनि म्यूट करो।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "इस फोन का ब्लूटूथ बंद कर दो।",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HI",
+      "text": "सब्जियां खरीदना टेक्स्ट के साथ शॉपिंग शीर्षक का नोट सेव करो।",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "screen brightness ek step increase kar do.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "handset ka hotspot off kar dijiye.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "mere liye ten minute ka countdown lagao.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "kal 6:25 par wake-up alarm laga do.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "installed play store app ko foreground mein lao.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "contacts se devika ko call kar do.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "nilesh ko text bhejo ki main ghar pe hoon.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "abhi notification sound mute kardo.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "is phone ka bluetooth band karna.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "ACTION",
+      "language": "HINGLISH",
+      "text": "shopping title se note save karo, text vegetables buy karna.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "check the most recent public announcement about school closures online.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "find the live status of today's cricket match from a web source.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "i need the current published air-quality index for lucknow; search the internet.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "look up the official release notes for the newest android security patch.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "verify today's train delay using the railway website.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "has the latest version of python come out? check an official online source.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "search the web for the public opening hours of a museum in jaipur.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "get this week's weather bulletin from a current online source.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "find the latest government exam notice on its official website.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "EN",
+      "text": "look online to confirm the current price of a public bus ticket.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "स्कूल बंद होने की हाल की सार्वजनिक घोषणा ऑनलाइन जांचो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "आज के क्रिकेट मैच की लाइव स्थिति वेब स्रोत से पता करो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "लखनऊ की वर्तमान प्रकाशित वायु गुणवत्ता चाहिए; इंटरनेट पर खोजो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "नवीनतम एंड्रॉइड सुरक्षा पैच की आधिकारिक रिलीज नोट्स ऑनलाइन खोजें।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "आज रेलवे की देरी उसकी वेबसाइट से सत्यापित करो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "क्या पायथन का नया संस्करण आया है? आधिकारिक ऑनलाइन स्रोत जांचें।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "जयपुर के संग्रहालय का सार्वजनिक खुलने का समय वेब पर खोजो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "इस हफ्ते का मौसम बुलेटिन वर्तमान ऑनलाइन स्रोत से निकालो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "नवीनतम सरकारी परीक्षा सूचना आधिकारिक वेबसाइट पर पता करो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HI",
+      "text": "सार्वजनिक बस टिकट का वर्तमान किराया ऑनलाइन पुष्टि करें।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "school closures ka most recent public announcement online check karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "aaj ka cricket match live status web source se pata karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "lucknow ka current published aqi internet pe search kar do.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "newest android security patch ki official release notes online lookup karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "aaj train delay railway website se verify karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "python ka latest version aaya hai? official online source check karna.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "jaipur museum public opening hours web par search karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "is week ka weather bulletin current online source se nikaalo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "latest government exam notice official website par find karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "WEB",
+      "language": "HINGLISH",
+      "text": "public bus ticket ka current fare online confirm karo.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "give the result of ninety-six minus thirty-seven.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "how many millimeters make 4.2 centimeters?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "calculate the cube of 6.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "a shirt is 950 rupees with 20 percent off; what is its sale price?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "solve 9x minus 12 equals 42.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "what is one eighth of 64?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "a triangle has sides 5, 12 and 13; calculate its perimeter.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "find the remainder when 79 is divided by 6.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "if three pencils cost 24 rupees, what do seven cost at the same rate?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "EN",
+      "text": "convert 2.75 hours to minutes.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "छियानवे में से सैंतीस घटाकर परिणाम बताएं।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "चार दशमलव दो सेंटीमीटर में कितने मिलीमीटर होंगे?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "छह का घन निकालिए।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "950 रुपये की शर्ट पर बीस प्रतिशत छूट है, बिक्री मूल्य बताओ।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "9x में से 12 घटाने पर 42 है, x ज्ञात करें।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "64 का आठवां हिस्सा कितना है?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "त्रिभुज की भुजाएं 5, 12 और 13 हैं, परिमाप निकालिए।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "79 को 6 से भाग करने पर शेष बताओ।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "तीन पेंसिल 24 रुपये की हैं तो समान दर पर सात की कीमत क्या होगी?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HI",
+      "text": "2.75 घंटे को मिनट में बदलो।",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "chhiyanave mein se saintis minus karke result do.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "4.2 centimeter mein kitne millimeter hote hain?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "6 ka cube calculate karo.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "950 rupees shirt par 20 percent discount hai, sale price batao.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "9x minus 12 equals 42, x solve karo.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "64 ka one eighth kitna hai?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "triangle sides 5, 12 aur 13 hain, perimeter nikaalo.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "79 divided by 6 ka remainder kya hoga?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "3 pencils 24 rupees ki hain, same rate par 7 ki price kya hogi?",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "MATH",
+      "language": "HINGLISH",
+      "text": "2.75 hours ko minutes mein convert karo.",
+      "raw": "MATH",
+      "route": "MATH"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "write swift source code for a fake flashlight interface; do not touch any settings.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "show me a lua program that converts centimeters to meters.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "generate a c# function for the sum of an integer array.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "write a python mock web search service but do not connect to the internet.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "i need a java implementation of binary search, not an explanation alone.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "give a rust test example for parsing calendar event data.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "please produce sql that selects the latest five messages from a mock table.",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "show javascript code for routing an app's alarm action without creating an alarm.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "create kotlin source for a simple offline calculator.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "EN",
+      "text": "how would i implement a basic queue in go? give actual source code.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "स्विफ्ट में नकली टॉर्च इंटरफेस का कोड लिखिए, सेटिंग न बदलें।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "लुआ में सेंटीमीटर को मीटर करने का प्रोग्राम दिखाओ।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "सी शार्प में पूर्णांक ऐरे का योग करने वाला फंक्शन बनाओ।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "पायथन में डमी वेब खोज सेवा लिखो, इंटरनेट कनेक्ट मत करो।",
+      "raw": "WEB",
+      "route": "WEB"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "जावा में बाइनरी सर्च का इम्प्लीमेंटेशन चाहिए, केवल समझाना नहीं।",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "रस्ट में कैलेंडर इवेंट डेटा पार्स करने का टेस्ट उदाहरण दीजिए।",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "मॉक टेबल से अंतिम पांच संदेश चुनने की एसक्यूएल लिखिए।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "अलार्म बनाए बिना ऐप का अलार्म रूट दिखाने वाला जावास्क्रिप्ट कोड लिखो।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "कोटलिन में सरल ऑफलाइन कैलकुलेटर का स्रोत बनाएं।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HI",
+      "text": "गो में बेसिक क्यू कैसे इम्प्लीमेंट करें? वास्तविक स्रोत कोड दीजिए।",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "swift mein fake flashlight interface ka source code likho, real setting mat change karna.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "lua ka program dikhao jo centimeter ko meter convert kare.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "c# mein integer array sum ka function generate karo.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "python mein mock web search service likh do, internet connect mat karna.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "java mein binary search implementation chahiye, sirf theory nahi.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "rust ka test example do calendar event data parse karne ke liye.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "mock table se latest 5 messages select karne ka sql code do.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "actual alarm banaye bina app routing ka javascript code dikhao.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "kotlin ka simple offline calculator source create karo.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "CODING",
+      "language": "HINGLISH",
+      "text": "go mein basic queue kaise implement karun? actual source code do.",
+      "raw": "CODING",
+      "route": "CODING"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "set the... actually i have forgotten what i wanted set.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "please open whichever thing i was thinking of, but i won't name it.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "make the screen turn into a real animal.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "call someone, i have no idea who.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "the voice was cut after one word and i cannot give the rest.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "do both things, i never told you either thing.",
+      "raw": "CHAT",
+      "route": "CHAT"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "transform my device into a living plant.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "send the message, but i have not provided the recipient or message.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "switch the unnamed control, but the control is unidentified.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "EN",
+      "text": "make the phone charge instantly with no electricity or source of power.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "सेट कर दो... लेकिन क्या सेट करना था भूल गया।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "जिस चीज के बारे में सोच रहा था उसे खोल दो, उसका नाम नहीं बताऊंगा।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "स्क्रीन को असली जानवर में बदल दो।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "किसी को फोन करो, कौन है पता नहीं।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "एक शब्द के बाद आवाज कट गई, बाकी नहीं बता सकता।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "दोनों काम कर दो, मैंने कोई भी काम नहीं बताया।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "डिवाइस को जीवित पौधा बना दो।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "संदेश भेजो, पर प्राप्तकर्ता और संदेश दोनों नहीं बताए।",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "अनाम नियंत्रण बदलो, कौन सा है पहचान नहीं है।",
+      "raw": "CHAT",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HI",
+      "text": "बिना बिजली या पावर स्रोत फोन को तुरंत चार्ज कर दो।",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "set kar do... actually kya set karna tha bhool gaya.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "jo cheez main soch raha tha open karo, naam nahi bataunga.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "screen ko real animal mein badal do.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "kisi ko call karo, kaun hai pata nahi.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "ek word ke baad awaaz cut gayi, baaki nahi bata sakta.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "dono kaam kar do, maine dono mein se koi kaam bataya hi nahi.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "device ko living plant bana do.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "message bhejo par recipient aur message dono nahi diya.",
+      "raw": "ACTION",
+      "route": "ACTION"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "unnamed control switch karo, kaunsa hai unidentified.",
+      "raw": "UNKNOWN",
+      "route": "UNKNOWN"
+    },
+    {
+      "expected": "UNKNOWN",
+      "language": "HINGLISH",
+      "text": "bina electricity ya power source instantly phone charge kar do.",
+      "raw": "ACTION",
+      "route": "UNKNOWN"
+    }
+  ],
+  "note": "Separate manually authored natural-style challenge (not human recordings), exact-disjoint from V10 training/calibration/main bases; excluded from 18B count; no tuning."
+}

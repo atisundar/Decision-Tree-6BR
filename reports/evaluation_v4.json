@@ -1,0 +1,1560 @@
+{
+  "version": 4,
+  "training_count": 6675,
+  "training_counts": {
+    "CHAT": 1376,
+    "ACTION": 1522,
+    "WEB": 462,
+    "MATH": 1001,
+    "CODING": 2314
+  },
+  "raw": {
+    "count": 100000,
+    "correct": 93123,
+    "accuracy": 0.93123,
+    "per_category": {
+      "CHAT": {
+        "correct": 16687,
+        "count": 20000,
+        "recall": 0.83435,
+        "precision": 0.8820233627570168,
+        "false_positives": 2232
+      },
+      "ACTION": {
+        "correct": 18333,
+        "count": 20000,
+        "recall": 0.91665,
+        "precision": 0.8712988926381826,
+        "false_positives": 2708
+      },
+      "WEB": {
+        "correct": 18431,
+        "count": 20000,
+        "recall": 0.92155,
+        "precision": 0.9483406225881142,
+        "false_positives": 1004
+      },
+      "MATH": {
+        "correct": 20000,
+        "count": 20000,
+        "recall": 1.0,
+        "precision": 0.9922111425311306,
+        "false_positives": 157
+      },
+      "CODING": {
+        "correct": 19672,
+        "count": 20000,
+        "recall": 0.9836,
+        "precision": 0.9620500782472613,
+        "false_positives": 776
+      }
+    }
+  },
+  "guarded": {
+    "count": 100000,
+    "correct": 98386,
+    "accuracy": 0.98386,
+    "per_category": {
+      "CHAT": {
+        "correct": 19686,
+        "count": 20000,
+        "recall": 0.9843,
+        "precision": 0.9402942300343905,
+        "false_positives": 1250
+      },
+      "ACTION": {
+        "correct": 19391,
+        "count": 20000,
+        "recall": 0.96955,
+        "precision": 0.9977873829371205,
+        "false_positives": 43
+      },
+      "WEB": {
+        "correct": 19344,
+        "count": 20000,
+        "recall": 0.9672,
+        "precision": 1.0,
+        "false_positives": 0
+      },
+      "MATH": {
+        "correct": 20000,
+        "count": 20000,
+        "recall": 1.0,
+        "precision": 0.9968598913422718,
+        "false_positives": 63
+      },
+      "CODING": {
+        "correct": 19965,
+        "count": 20000,
+        "recall": 0.99825,
+        "precision": 0.9872422489244919,
+        "false_positives": 258
+      }
+    }
+  },
+  "weights_count": 29330,
+  "bytes": 577613,
+  "duplicate_count": 0,
+  "unique_count": 100000,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "raw": {
+        "CHAT": 16687,
+        "ACTION": 2280,
+        "WEB": 587,
+        "CODING": 387,
+        "MATH": 59
+      },
+      "guard": {
+        "CHAT": 19686,
+        "CODING": 212,
+        "ACTION": 43,
+        "MATH": 59
+      },
+      "languages": {
+        "EN": {
+          "count": 6667,
+          "raw_correct": 5241,
+          "guarded_correct": 6660
+        },
+        "HI": {
+          "count": 6667,
+          "raw_correct": 6088,
+          "guarded_correct": 6564
+        },
+        "HINGLISH": {
+          "count": 6666,
+          "raw_correct": 5358,
+          "guarded_correct": 6462
+        }
+      },
+      "errors": [
+        {
+          "text": "Please leave Python alone for class.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "Please leave Kotlin alone for a beginner.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "Please leave Kotlin alone with an example.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "Please leave Python alone for this example.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "I am wondering how Kotlin works, for class",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "Please leave databases alone for this example.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "Please leave Kotlin alone for a test.",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "EN"
+        },
+        {
+          "text": "phone को मत बदलना आज",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "ACTION",
+          "language": "HI"
+        },
+        {
+          "text": "Python को मत बदलना एक छात्र के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "साफ शब्दों में मुझे Kotlin की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Java को मत बदलना आज के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Kotlin को मत बदलना अभ्यास के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "आज के लिए Kotlin समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "आज मुझे calculator की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "Python को मत बदलना आज",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "अभी calculator समझाओ",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "आज के लिए Python समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "एक बार Kotlin समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Wi-Fi को मत बदलना ठीक से",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "ठीक से मुझे Python की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "उदाहरण के लिए Java क्या है",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "phone क्यों जरूरी है सरल तरीके से",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "ACTION",
+          "language": "HI"
+        },
+        {
+          "text": "databases को मत बदलना एक छात्र के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "DND को मत बदलना अभी",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "databases को मत बदलना अभी",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "संक्षेप में databases समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Java को मत बदलना साफ शब्दों में",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "databases को मत बदलना अभी तुरंत",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "अभी तुरंत मुझे calculator की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "phone को मत बदलना इस बार",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "ACTION",
+          "language": "HI"
+        },
+        {
+          "text": "Python को मत बदलना सरल तरीके से",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "Java को मत बदलना ठीक से",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "Kotlin क्यों जरूरी है कृपया",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "calculator को मत बदलना शाम",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "Python क्यों जरूरी है आज के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "environment को मत बदलना ठीक से",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "phone को मत बदलना जल्दी",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "ACTION",
+          "language": "HI"
+        },
+        {
+          "text": "Java को मत बदलना संक्षेप में",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "संक्षेप में connections समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "अभ्यास के लिए Python समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Kotlin कैसे काम करता है उदाहरण के लिए",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "सुबह Kotlin समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "जल्दी मुझे calculator की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "ठीक से मुझे Java की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "ठीक से मुझे Kotlin की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "उदाहरण के लिए Kotlin क्या है",
+          "expected": "CHAT",
+          "raw": "CHAT",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "Kotlin को मत बदलना सरल तरीके से",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "Bluetooth को मत बदलना उदाहरण के लिए",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "एक छात्र के लिए Java समझाओ",
+          "expected": "CHAT",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे लिए मुझे calculator की जानकारी चाहिए",
+          "expected": "CHAT",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        }
+      ]
+    },
+    {
+      "label": "ACTION",
+      "raw": {
+        "ACTION": 18333,
+        "CHAT": 1222,
+        "WEB": 243,
+        "CODING": 109,
+        "MATH": 93
+      },
+      "guard": {
+        "ACTION": 19391,
+        "CHAT": 604,
+        "CODING": 5
+      },
+      "languages": {
+        "EN": {
+          "count": 6667,
+          "raw_correct": 5886,
+          "guarded_correct": 6667
+        },
+        "HI": {
+          "count": 6667,
+          "raw_correct": 6462,
+          "guarded_correct": 6058
+        },
+        "HINGLISH": {
+          "count": 6666,
+          "raw_correct": 5985,
+          "guarded_correct": 6666
+        }
+      },
+      "errors": [
+        {
+          "text": "accessibility ऑन कर दो एक बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "torch ऑन कर दो मेरे लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "data saver ऑन कर दो आज",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "quick share ऑन कर दो ठीक से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calculator ऑन कर दो जल्दी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "vibration ऑन कर दो अभ्यास के लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "gallery ऑन कर दो कृपया",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "eye comfort ऑन कर दो थोड़ा",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "keyboard ऑन कर दो जल्दी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "font size ऑन कर दो शाम",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "GPS ऑन कर दो थोड़ा",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "screen recorder ऑन कर दो अभी तुरंत",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "quick settings ऑन कर दो उदाहरण के लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "DND ऑन कर दो सरल तरीके से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "contacts ऑन कर दो सुबह",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "internet ऑन कर दो इस बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "hotspot ऑन कर दो साफ शब्दों में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "photos ऑन कर दो शाम",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "airplane mode ऑन कर दो उदाहरण के लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "developer options ऑन कर दो कृपया",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "wallpaper ऑन कर दो शाम",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "vibration ऑन कर दो सुबह",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "one handed mode ऑन कर दो थोड़ा",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "network ऑन कर दो संक्षेप में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "sound settings ऑन कर दो उदाहरण के लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "internet ऑन कर दो सुबह",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "vibration ऑन कर दो मेरे फोन पर",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "contacts ऑन कर दो संक्षेप में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "storage ऑन कर दो एक छात्र के लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "torch ऑन कर दो जल्दी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "one handed mode ऑन कर दो अभी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "screen recorder ऑन कर दो अभी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "reading mode ऑन कर दो मेरे लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "settings ऑन कर दो जल्दी",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "network ऑन कर दो ठीक से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "vibration ऑन कर दो मेरे लिए",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "quick settings ऑन कर दो इस बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "font size ऑन कर दो संक्षेप में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "mobile data ऑन कर दो इस बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "files ऑन कर दो कृपया",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "battery saver ऑन कर दो आज",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Wi-Fi ऑन कर दो संक्षेप में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "connections ऑन कर दो आज",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "photos ऑन कर दो मेरे फोन पर",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "GPS ऑन कर दो साफ शब्दों में",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "camera ऑन कर दो शाम",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "keyboard ऑन कर दो मेरे फोन पर",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "dark mode ऑन कर दो शाम",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Bluetooth ऑन कर दो इस बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "photos ऑन कर दो इस बार",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        }
+      ]
+    },
+    {
+      "label": "WEB",
+      "raw": {
+        "WEB": 18431,
+        "CHAT": 933,
+        "ACTION": 356,
+        "CODING": 280
+      },
+      "guard": {
+        "WEB": 19344,
+        "CHAT": 615,
+        "CODING": 41
+      },
+      "languages": {
+        "EN": {
+          "count": 6667,
+          "raw_correct": 6667,
+          "guarded_correct": 6667
+        },
+        "HI": {
+          "count": 6667,
+          "raw_correct": 5139,
+          "guarded_correct": 6667
+        },
+        "HINGLISH": {
+          "count": 6666,
+          "raw_correct": 6625,
+          "guarded_correct": 6010
+        }
+      },
+      "errors": [
+        {
+          "text": "web search music in Hyderabad",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search language learning in Shimla",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search smartphones in Coimbatore",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search solar power in Lucknow",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Indian history in Pune",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search sports in Aligarh",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search databases in Lucknow",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Bluetooth in Noida",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search networks in Pune",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search education policy in Nagpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search science in Jabalpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search networks in Shimla",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search architecture in Dehradun",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search books in Patna",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search history in Kanpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search education in Patna",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search grammar in Udaipur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search nature in Gwalior",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Java in Noida",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search oceans in Madurai",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search language learning in Indore",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search photography in Indore",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search books in Bengaluru",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Indian history in Ahmedabad",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Wi-Fi in Udaipur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search friendship in Gwalior",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Indian history in Mumbai",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search the moon in Nagpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Indian history in Jaipur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search One UI in Meerut",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search poetry in Kanpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search architecture in Jodhpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search biology in Dehradun",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search healthcare technology in Ajmer",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search artificial intelligence in Bengaluru",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search networks in Lucknow",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search mathematics in Jabalpur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search trees in Mumbai",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search science in Mathura",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Wi-Fi in Madurai",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search healthcare technology in Delhi",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Kotlin in Gorakhpur",
+          "expected": "WEB",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search public transport in Coimbatore",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search food in Ahmedabad",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Java in Haridwar",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search trees in Jaipur",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search Bluetooth in Jodhpur",
+          "expected": "WEB",
+          "raw": "CODING",
+          "route": "CODING",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search space in Ajmer",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search robots in Bengaluru",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        },
+        {
+          "text": "web search geography in Indore",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HINGLISH"
+        }
+      ]
+    },
+    {
+      "label": "MATH",
+      "raw": {
+        "MATH": 20000
+      },
+      "guard": {
+        "MATH": 20000
+      },
+      "languages": {
+        "EN": {
+          "count": 6667,
+          "raw_correct": 6667,
+          "guarded_correct": 6667
+        },
+        "HI": {
+          "count": 6667,
+          "raw_correct": 6667,
+          "guarded_correct": 6667
+        },
+        "HINGLISH": {
+          "count": 6666,
+          "raw_correct": 6666,
+          "guarded_correct": 6666
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "CODING",
+      "raw": {
+        "CODING": 19672,
+        "WEB": 174,
+        "CHAT": 77,
+        "ACTION": 72,
+        "MATH": 5
+      },
+      "guard": {
+        "CODING": 19965,
+        "CHAT": 31,
+        "MATH": 4
+      },
+      "languages": {
+        "EN": {
+          "count": 6667,
+          "raw_correct": 6452,
+          "guarded_correct": 6652
+        },
+        "HI": {
+          "count": 6667,
+          "raw_correct": 6575,
+          "guarded_correct": 6647
+        },
+        "HINGLISH": {
+          "count": 6666,
+          "raw_correct": 6645,
+          "guarded_correct": 6666
+        }
+      },
+      "errors": [
+        {
+          "text": "Build a R sample implementing calendar please",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a R sample implementing web search when you can",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a R sample implementing calendar in simple words",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C# sample implementing calendar this morning",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a R sample implementing inheritance in simple words",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C# sample implementing web search this evening",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C++ sample implementing graph traversal this evening",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C# sample implementing simple interest right now",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C sample implementing graph traversal today",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a PHP sample implementing operator overloading when you can",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C++ sample implementing operator overloading on my F55",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a PHP sample implementing web search today",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a Go sample implementing notes right now",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C++ sample implementing notes right now",
+          "expected": "CODING",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "Build a C++ sample implementing calendar please",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "EN"
+        },
+        {
+          "text": "R में matrix multiplication का कोड ठीक करो सरल तरीके से",
+          "expected": "CODING",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "graph traversal के लिए Go का उदाहरण बनाओ मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "R में notes का कोड ठीक करो मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calendar के लिए Bash का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calendar के लिए C++ का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "notes के लिए Dart का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "operator overloading के लिए C++ का उदाहरण बनाओ एक बार",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calendar के लिए C# का उदाहरण बनाओ ठीक से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "C में calendar का कोड ठीक करो संक्षेप में",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calendar के लिए Swift का उदाहरण बनाओ मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "operator overloading के लिए Go का उदाहरण बनाओ मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "operator overloading के लिए Lua का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "matrix multiplication के लिए R का उदाहरण बनाओ सुबह",
+          "expected": "CODING",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "matrix multiplication के लिए Dart का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        },
+        {
+          "text": "graph traversal के लिए C# का उदाहरण बनाओ मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "C में contact list का कोड ठीक करो मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "calendar के लिए C# का उदाहरण बनाओ इस बार",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "word count के लिए C++ का उदाहरण बनाओ मेरे फोन पर",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "notes के लिए C++ का उदाहरण बनाओ सरल तरीके से",
+          "expected": "CODING",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में matrix multiplication का कोड ठीक करो ठीक से",
+          "expected": "CODING",
+          "raw": "MATH",
+          "route": "MATH",
+          "language": "HI"
+        }
+      ]
+    }
+  ],
+  "limitations": "Template-generated synthetic model tests, not human interactions or phone tests; no settings changed. V3 failures fed into training, V4 exact normalized strings held out."
+}

@@ -1,0 +1,1703 @@
+{
+  "version": 5,
+  "training_count": 11320,
+  "training_counts": {
+    "CHAT": 1690,
+    "ACTION": 2131,
+    "WEB": 1118,
+    "MATH": 1001,
+    "CODING": 2349,
+    "UNKNOWN": 3031
+  },
+  "raw": {
+    "count": 1800000,
+    "correct": 1448556,
+    "accuracy": 0.8047533333333333,
+    "per_category": {
+      "CHAT": {
+        "correct": 281547,
+        "count": 300000,
+        "precision": 0.640305930994958,
+        "recall": 0.93849,
+        "false_positives": 158160
+      },
+      "ACTION": {
+        "correct": 212483,
+        "count": 300000,
+        "precision": 0.598221801791149,
+        "recall": 0.7082766666666667,
+        "false_positives": 142708
+      },
+      "WEB": {
+        "correct": 273077,
+        "count": 300000,
+        "precision": 0.8586759993836885,
+        "recall": 0.9102566666666667,
+        "false_positives": 44944
+      },
+      "MATH": {
+        "correct": 204643,
+        "count": 300000,
+        "precision": 0.9800252856609232,
+        "recall": 0.6821433333333333,
+        "false_positives": 4171
+      },
+      "CODING": {
+        "correct": 269439,
+        "count": 300000,
+        "precision": 0.9946068660022148,
+        "recall": 0.89813,
+        "false_positives": 1461
+      },
+      "UNKNOWN": {
+        "correct": 207367,
+        "count": 300000,
+        "precision": 1.0,
+        "recall": 0.6912233333333333,
+        "false_positives": 0
+      }
+    }
+  },
+  "guarded": {
+    "count": 1800000,
+    "correct": 1782502,
+    "accuracy": 0.9902788888888889,
+    "per_category": {
+      "CHAT": {
+        "correct": 300000,
+        "count": 300000,
+        "precision": 0.9998100360931423,
+        "recall": 1.0,
+        "false_positives": 57
+      },
+      "ACTION": {
+        "correct": 300000,
+        "count": 300000,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "WEB": {
+        "correct": 300000,
+        "count": 300000,
+        "precision": 0.9989644068981822,
+        "recall": 1.0,
+        "false_positives": 311
+      },
+      "MATH": {
+        "correct": 286105,
+        "count": 300000,
+        "precision": 1.0,
+        "recall": 0.9536833333333333,
+        "false_positives": 0
+      },
+      "CODING": {
+        "correct": 296397,
+        "count": 300000,
+        "precision": 1.0,
+        "recall": 0.98799,
+        "false_positives": 0
+      },
+      "UNKNOWN": {
+        "correct": 300000,
+        "count": 300000,
+        "precision": 0.9459842966606754,
+        "recall": 1.0,
+        "false_positives": 17130
+      }
+    }
+  },
+  "weights_count": 67416,
+  "bytes": 1301260,
+  "unique_count": 1800000,
+  "duplicate_count": 0,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "raw": {
+        "CHAT": 281547,
+        "WEB": 1578,
+        "ACTION": 16628,
+        "CODING": 247
+      },
+      "guard": {
+        "CHAT": 300000
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 89911,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 91872,
+          "guarded_correct": 100000
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 99764,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "ACTION",
+      "raw": {
+        "CHAT": 85821,
+        "ACTION": 212483,
+        "CODING": 1214,
+        "WEB": 480,
+        "MATH": 2
+      },
+      "guard": {
+        "ACTION": 300000
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 66076,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 99998,
+          "guarded_correct": 100000
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 46409,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "WEB",
+      "raw": {
+        "WEB": 273077,
+        "CHAT": 24939,
+        "ACTION": 1984
+      },
+      "guard": {
+        "WEB": 300000
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 100000,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 73077,
+          "guarded_correct": 100000
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 100000,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "MATH",
+      "raw": {
+        "WEB": 9956,
+        "MATH": 204643,
+        "ACTION": 85401
+      },
+      "guard": {
+        "MATH": 286105,
+        "UNKNOWN": 13895
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 90044,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 14599,
+          "guarded_correct": 86105
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 100000,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": [
+        {
+          "text": "समीकरण 49x - 1292 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 72x - 1240 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 29x - 1117 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 72x - 1024 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 59x - 1075 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 65x - 1279 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 36x - 1029 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 75x - 1207 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 81x - 1189 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 77x - 1056 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 21x - 1127 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 24x - 1206 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 79x - 1265 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 75x - 1056 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 48x - 1262 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 55x - 1178 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 66x - 1009 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 86x - 1289 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 45x - 1038 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 51x - 1224 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 33x - 1166 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 22x - 1282 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 87x - 1143 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 41x - 1109 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 15x - 1072 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 65x - 1176 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 80x - 1035 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 56x - 1128 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 27x - 1169 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 47x - 1104 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 18x - 1047 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 45x - 1044 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 65x - 1161 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 74x - 1204 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 41x - 1292 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 65x - 1149 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 86x - 1270 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 87x - 1156 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 52x - 1002 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 67x - 1212 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 30x - 1261 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 61x - 1251 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 39x - 1063 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 85x - 1271 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 64x - 1267 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 85x - 1155 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 36x - 1272 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 79x - 1199 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 52x - 1091 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 30x - 1027 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 87x - 1096 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 80x - 1005 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 36x - 1156 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 58x - 1149 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 45x - 1130 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 76x - 1005 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 81x - 1272 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 79x - 1094 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 48x - 1179 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 40x - 1169 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 65x - 1185 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 86x - 1011 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 60x - 1296 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 39x - 1012 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 90x - 1224 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 52x - 1118 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 76x - 1091 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 11x - 1259 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 11x - 1245 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 36x - 1181 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 30x - 1038 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 18x - 1058 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 30x - 1143 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 30x - 1023 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 87x - 1117 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 16x - 1007 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 70x - 1113 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 54x - 1161 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 25x - 1030 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 14x - 1240 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 55x - 1191 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 90x - 1077 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 64x - 1180 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 53x - 1137 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 42x - 1034 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 32x - 1267 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 77x - 1008 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 83x - 1244 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 11x - 1216 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 47x - 1129 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 81x - 1257 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 13x - 1035 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 60x - 1202 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 59x - 1170 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 27x - 1107 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 64x - 1014 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 21x - 1255 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 89x - 1105 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 34x - 1233 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "समीकरण 31x - 1083 = 0 हल करो अगली बार के लिए",
+          "expected": "MATH",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        }
+      ]
+    },
+    {
+      "label": "CODING",
+      "raw": {
+        "CODING": 269439,
+        "WEB": 206,
+        "ACTION": 16177,
+        "CHAT": 14178
+      },
+      "guard": {
+        "CODING": 296397,
+        "UNKNOWN": 3235,
+        "WEB": 311,
+        "CHAT": 57
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 99794,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 81637,
+          "guarded_correct": 96397
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 88008,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": [
+        {
+          "text": "Lua में contact list का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Ruby में web search का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "Java में clock का कोड ठीक करो मेरे फोन पर आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "CSS में clock का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में alarm का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में calendar का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में inheritance का कोड ठीक करो जल्दी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में CSV reader का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में JSON parser का कोड ठीक करो मेरे फोन पर आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "flashlight के लिए CSS का उदाहरण बनाओ सुबह आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C# में alarm का कोड ठीक करो एक बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में network request का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C में Wi-Fi का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C में flashlight का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C में clock का कोड ठीक करो सुबह आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में flashlight का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में clock का कोड ठीक करो आज के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C में stack का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में average का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में web search का कोड ठीक करो आज के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "R में word count का कोड ठीक करो जल्दी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में web search का कोड ठीक करो एक बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "C में calendar का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Python में Wi-Fi का कोड ठीक करो जल्दी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में notes का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Python में web search का कोड ठीक करो आज के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में JSON parser का कोड ठीक करो एक बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में web search का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "C में operator overloading का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में calendar का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में memory management का कोड ठीक करो सरल तरीके से आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में flashlight का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में dark mode का कोड ठीक करो सरल तरीके से आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में percentage का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में notes का कोड ठीक करो ठीक से आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "PHP में calculator का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में web search का कोड ठीक करो सुबह आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "C में Bluetooth का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Ruby में notes का कोड ठीक करो मेरे फोन पर आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में anagram का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में web search का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "Rust में clock का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में chatbot का कोड ठीक करो शाम आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में alarm का कोड ठीक करो जल्दी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में notes का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "TypeScript में web search का कोड ठीक करो ठीक से आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में CSV reader का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "CSS में Android settings का कोड ठीक करो मेरे फोन पर आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में clock का कोड ठीक करो थोड़ा आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में network request का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में memory management का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में flashlight का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "calculator के लिए CSS का उदाहरण बनाओ संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "PHP में JSON parser का कोड ठीक करो कृपया आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में dark mode का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "PHP में REST API का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में Wi-Fi का कोड ठीक करो थोड़ा आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में notes का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C# में operator overloading का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में notes का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Java में calendar का कोड ठीक करो इस बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में alarm का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में bubble sort का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C++ में memory management का कोड ठीक करो इस बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Lua में CSV reader का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में network request का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Ruby में Android settings का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Bluetooth के लिए CSS का उदाहरण बनाओ शाम आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में file server का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "PHP में bubble sort का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "C# में chatbot का कोड ठीक करो सुबह आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Rust में calculator का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में flashlight का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Android settings के लिए CSS का उदाहरण बनाओ अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "PHP में chatbot का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में memory management का कोड ठीक करो एक बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में queue का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "calculator के लिए CSS का उदाहरण बनाओ थोड़ा आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Kotlin में notes का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में JSON parser का कोड ठीक करो कृपया आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में flashlight का कोड ठीक करो इस बार आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में dark mode का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में dark mode का कोड ठीक करो मेरे लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "CSS में network request का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "HTML में stack का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में bubble sort का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Bash में clock का कोड ठीक करो सुबह आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में JSON parser का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में web search का कोड ठीक करो जल्दी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "Rust में calculator का कोड ठीक करो एक छात्र के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "notes के लिए CSS का उदाहरण बनाओ आज के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में Android settings का कोड ठीक करो संक्षेप में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Wi-Fi के लिए CSS का उदाहरण बनाओ आज आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "R में web search का कोड ठीक करो सरल तरीके से आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "Bash में Wi-Fi का कोड ठीक करो शाम आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "REST API के लिए CSS का उदाहरण बनाओ अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Dart में form validation का कोड ठीक करो अभी तुरंत आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Go में CSV reader का कोड ठीक करो अभी आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "Swift में memory management का कोड ठीक करो साफ शब्दों में आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        },
+        {
+          "text": "SQL में contact list का कोड ठीक करो अभ्यास के लिए आज इसी वक्त",
+          "expected": "CODING",
+          "raw": "ACTION",
+          "route": "UNKNOWN",
+          "language": "HI"
+        }
+      ]
+    },
+    {
+      "label": "UNKNOWN",
+      "raw": {
+        "UNKNOWN": 207367,
+        "WEB": 32724,
+        "CHAT": 33222,
+        "ACTION": 22518,
+        "MATH": 4169
+      },
+      "guard": {
+        "UNKNOWN": 300000
+      },
+      "languages": {
+        "EN": {
+          "count": 100000,
+          "raw_correct": 54948,
+          "guarded_correct": 100000
+        },
+        "HI": {
+          "count": 100000,
+          "raw_correct": 86225,
+          "guarded_correct": 100000
+        },
+        "HINGLISH": {
+          "count": 100000,
+          "raw_correct": 66194,
+          "guarded_correct": 100000
+        }
+      },
+      "errors": []
+    }
+  ],
+  "limitations": "Generated templated stress tests (including fabricated noise); Hindi-frame may contain English device vocabulary. Exact normalized strings held out from training and V4. No human speech/device validation; no actions executed. UNKNOWN is a rejection outcome. The duplicate-detected UNKNOWN shard was rerun after fixing template overlap; other completed shards preserved."
+}

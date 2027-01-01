@@ -1,0 +1,172 @@
+{
+  "version": 10,
+  "name": "Decision Tree 6BR",
+  "format": "normalized base + ⟬context1 | context2 | context3⟭",
+  "unique_base_count": 126069,
+  "proof": "global unique normalized base, exact disjointness from prior bases/training/calibration, unique separator-free context pools shared by every outcome, deterministic mixed-radix injection, new marker absent prior text",
+  "limits": "18B unique normalized strings target; highly correlated context variations of base semantic templates, NOT independent semantic ideas or real speech. No actions executed.",
+  "groups": {
+    "CHAT/EN": {
+      "unique_base_count": 642,
+      "sha256": "f2ca2f1adb8c2c1a90894797bca049d71d31dc99563952797f630a8146d4f36c",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/EN": {
+      "unique_base_count": 462,
+      "sha256": "17640e4790df6b204819a5917a31c5605f6617efb2dce89ab8a954f4a26dbc43",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/EN": {
+      "unique_base_count": 7200,
+      "sha256": "7d4ec030bc431ffe8ecdeaa2358b823fe3c9d053c6dfbed7fae7ca919ce7919d",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/EN": {
+      "unique_base_count": 24807,
+      "sha256": "2727470a6805d9619844508dc3e56ab73357c9139ba25ebdfc275503592ffa73",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/EN": {
+      "unique_base_count": 6912,
+      "sha256": "7c7bf6bf72ef9e00d13dfdf867c4fe2bc725044c7d31a29e8bacf72bd00abf8c",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "UNKNOWN/EN": {
+      "unique_base_count": 2000,
+      "sha256": "ab0b6f80e31562a9ca739590e0b97909c938e2770323cd651a054fe6d5ef1e27",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CHAT/HI": {
+      "unique_base_count": 642,
+      "sha256": "4bc9f80626bb33f97002b0c01fcd04d6445fb9ca1f3c3f9b6220a8626df85081",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/HI": {
+      "unique_base_count": 462,
+      "sha256": "384a94293fed8d10ec0efcd030d2da4d418734c70cd3deaec69222fc5252b46b",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/HI": {
+      "unique_base_count": 7200,
+      "sha256": "5a4f9d166e53d8c9a9edba8162e563080446a20db356b944221c1e445b44d75f",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/HI": {
+      "unique_base_count": 24807,
+      "sha256": "4597d1a533c864c862cea5621a2587a2c50bf3f1a4895a7d0e3f20291276f190",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/HI": {
+      "unique_base_count": 6912,
+      "sha256": "cf8a24bffb7740a978831b5da48733d623ee696955deb8ebddbc5e108cbe4516",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "UNKNOWN/HI": {
+      "unique_base_count": 2000,
+      "sha256": "67c79ce40b6ae97af3d607caa8ce1b584c34edf3ed80f4832d68b34a818f3802",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CHAT/HINGLISH": {
+      "unique_base_count": 642,
+      "sha256": "cfaf75e74be6bc8d6721471efcb3dc7b5201890d287b02aa0d4648c25d699d17",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/HINGLISH": {
+      "unique_base_count": 462,
+      "sha256": "b51e080377f7c127ad0d0e105b7b8e5d770577a9f8c1cfc2dfc8ff460021e1b7",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/HINGLISH": {
+      "unique_base_count": 7200,
+      "sha256": "692b8c1dda88ef4d5795f84f063354400c32ea1fbf7ee34f82ee1a87d8a3a8ac",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/HINGLISH": {
+      "unique_base_count": 24807,
+      "sha256": "d812c73322cd0c944056ffcbd41a3bbab92814a416b3f3e57bb68bdb90b7c321",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/HINGLISH": {
+      "unique_base_count": 6912,
+      "sha256": "70d52728f8ca5312f1547d0bed9de580d5e8140bff8a18dc8732c54718f5154d",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "UNKNOWN/HINGLISH": {
+      "unique_base_count": 2000,
+      "sha256": "c84e64f4cb5143e21e60ee473605629c6ff64eee36588b5675e460984cffa636",
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    }
+  }
+}

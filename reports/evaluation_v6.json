@@ -1,0 +1,2507 @@
+{
+  "version": 6,
+  "training_count": 28818,
+  "training_counts": {
+    "CHAT": 1690,
+    "ACTION": 2131,
+    "WEB": 1118,
+    "MATH": 14896,
+    "CODING": 5952,
+    "UNKNOWN": 3031
+  },
+  "raw": {
+    "count": 12000000,
+    "correct": 6327678,
+    "accuracy": 0.5273065,
+    "per_category": {
+      "CHAT": {
+        "correct": 1908505,
+        "count": 2000000,
+        "precision": 0.3426134633723201,
+        "recall": 0.9542525,
+        "false_positives": 3661927
+      },
+      "ACTION": {
+        "correct": 1134758,
+        "count": 2000000,
+        "precision": 0.5286114305971509,
+        "recall": 0.567379,
+        "false_positives": 1011919
+      },
+      "WEB": {
+        "correct": 1576400,
+        "count": 2000000,
+        "precision": 0.6820867423608146,
+        "recall": 0.7882,
+        "false_positives": 734743
+      },
+      "MATH": {
+        "correct": 119291,
+        "count": 2000000,
+        "precision": 0.9980506007161741,
+        "recall": 0.0596455,
+        "false_positives": 233
+      },
+      "CODING": {
+        "correct": 1003551,
+        "count": 2000000,
+        "precision": 0.792036784628243,
+        "recall": 0.5017755,
+        "false_positives": 263500
+      },
+      "UNKNOWN": {
+        "correct": 585173,
+        "count": 2000000,
+        "precision": 1.0,
+        "recall": 0.2925865,
+        "false_positives": 0
+      }
+    }
+  },
+  "guarded": {
+    "count": 12000000,
+    "correct": 11985236,
+    "accuracy": 0.9987696666666667,
+    "per_category": {
+      "CHAT": {
+        "correct": 1999987,
+        "count": 2000000,
+        "precision": 0.9939310177571901,
+        "recall": 0.9999935,
+        "false_positives": 12212
+      },
+      "ACTION": {
+        "correct": 1994440,
+        "count": 2000000,
+        "precision": 1.0,
+        "recall": 0.99722,
+        "false_positives": 0
+      },
+      "WEB": {
+        "correct": 1990948,
+        "count": 2000000,
+        "precision": 0.9999301888867739,
+        "recall": 0.995474,
+        "false_positives": 139
+      },
+      "MATH": {
+        "correct": 2000000,
+        "count": 2000000,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0
+      },
+      "CODING": {
+        "correct": 1999861,
+        "count": 2000000,
+        "precision": 0.9988013550680955,
+        "recall": 0.9999305,
+        "false_positives": 2400
+      },
+      "UNKNOWN": {
+        "correct": 2000000,
+        "count": 2000000,
+        "precision": 0.9999935000422497,
+        "recall": 1.0,
+        "false_positives": 13
+      }
+    }
+  },
+  "weights_count": 54522,
+  "bytes": 1065060,
+  "unique_count": 12000000,
+  "duplicate_count": 0,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "raw": {
+        "CHAT": 1908505,
+        "WEB": 8897,
+        "ACTION": 69124,
+        "CODING": 13452,
+        "MATH": 22
+      },
+      "guard": {
+        "CHAT": 1999987,
+        "UNKNOWN": 13
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 636341,
+          "guarded_correct": 666654
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 605889,
+          "guarded_correct": 666667
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 666275,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [
+        {
+          "text": "I am curious about architecture, right now, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about healthcare technology, right now, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about architecture, today, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about education policy, today, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about healthcare technology, today, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about architecture, now, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about electricity, today, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about education policy, right now, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about electricity, right now, for the current turn, in clear terms",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about architecture, right now, for the current turn, carefully",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about architecture, today, for the current turn, carefully",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about education policy, today, for the current turn, carefully",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        },
+        {
+          "text": "I am curious about electricity, today, for the current turn, carefully",
+          "expected": "CHAT",
+          "raw": "WEB",
+          "route": "UNKNOWN",
+          "language": "EN"
+        }
+      ],
+      "count": 2000000
+    },
+    {
+      "label": "ACTION",
+      "raw": {
+        "CHAT": 836758,
+        "ACTION": 1134758,
+        "WEB": 7656,
+        "CODING": 20617,
+        "MATH": 211
+      },
+      "guard": {
+        "ACTION": 1994440,
+        "CHAT": 5560
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 356532,
+          "guarded_correct": 666667
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 644016,
+          "guarded_correct": 661107
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 134210,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [
+        {
+          "text": "ठीक से ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो शाम, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "अभी तुरंत ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो अभी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो अभ्यास के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो सुबह, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "कृपया ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो एक छात्र के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो आज के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो उदाहरण के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो ठीक से, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "अभ्यास के लिए ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो अभी तुरंत, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो उदाहरण के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "थोड़ा ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो संक्षेप में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो मेरे लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो ठीक से, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो उदाहरण के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो आज के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "संक्षेप में ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "अभी ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो साफ शब्दों में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो आज, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो आज के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो एक बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो एक छात्र के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो आज के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो अभी तुरंत, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो सुबह, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो संक्षेप में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो अभी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो आज, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो जल्दी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो आज, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो ठीक से, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "जल्दी ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो मेरे लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो आज, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "सुबह ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो मेरे लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो अभ्यास के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो शाम, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो थोड़ा, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो एक छात्र के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इस बार ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां की सेटिंग दिखाओ कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो अभी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो एक छात्र के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "एक छात्र के लिए ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो संक्षेप में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां की सेटिंग दिखाओ सुबह, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो सुबह, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो अभ्यास के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो उदाहरण के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो जल्दी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "सुबह ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो सरल तरीके से, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो अभी तुरंत, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो मेरे लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो उदाहरण के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो संक्षेप में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो शाम, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां की सेटिंग दिखाओ जल्दी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो सुबह, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे लिए ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो थोड़ा, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो इस बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो थोड़ा, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "आज के लिए ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां की सेटिंग दिखाओ अभी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो मेरे लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो अभ्यास के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां को ऑन करो थोड़ा, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो अभ्यास के लिए, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो आज, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "उदाहरण के लिए ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो शाम, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "अभ्यास के लिए ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "साफ शब्दों में ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो अभी तुरंत, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "शाम ऐप अनुमतियां चालू कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "एक बार ऐप अनुमतियां बंद कर दो, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो अभी तुरंत, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑन कर दो एक बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां अभी चालू कर दो मेरे फोन पर, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां बंद कर दो मेरे फोन पर, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां खोल दो कृपया, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो एक बार, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "मेरे फोन पर ऐप अनुमतियां खोलो अभी, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऐप अनुमतियां ऑफ करो संक्षेप में, अलग अनुरोध के लिए, ध्यान से",
+          "expected": "ACTION",
+          "raw": "CODING",
+          "route": "CHAT",
+          "language": "HI"
+        }
+      ],
+      "count": 2000000
+    },
+    {
+      "label": "WEB",
+      "raw": {
+        "WEB": 1576400,
+        "CHAT": 312020,
+        "ACTION": 107968,
+        "CODING": 3612
+      },
+      "guard": {
+        "WEB": 1990948,
+        "CHAT": 6652,
+        "CODING": 2400
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 666666,
+          "guarded_correct": 666667
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 247327,
+          "guarded_correct": 657615
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 662407,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [
+        {
+          "text": "Ghaziabad में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Surat का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Noida में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Gorakhpur की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Meerut की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Agra की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Nagpur में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Gwalior में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Jodhpur का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Ranchi की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Chandigarh की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Hyderabad की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Meerut की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Madurai की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Nagpur की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Patna का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Bareilly में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऑनलाइन Mumbai की कृत्रिम बुद्धिमत्ता जानकारी ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Jaipur की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chandigarh में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ranchi की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Kolkata का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Udaipur में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ajmer में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chennai में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Surat में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ajmer में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Gorakhpur में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Haridwar की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Faridabad में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Amritsar की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Jabalpur की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Dehradun की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Mathura की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Gwalior की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Coimbatore में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Gorakhpur में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Haridwar की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऑनलाइन Jaipur की कृत्रिम बुद्धिमत्ता जानकारी ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ajmer की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऑनलाइन Madurai की कृत्रिम बुद्धिमत्ता जानकारी ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Udaipur में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ranchi में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Bhopal की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Indore की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ranchi की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Hyderabad में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Kolkata की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Mumbai की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Patna में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Ghaziabad की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Noida में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Kolkata में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Mathura में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Pune की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chennai की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Ajmer की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Bhopal का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Bhopal में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ludhiana की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Varanasi की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Aligarh में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chennai की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chandigarh की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Bengaluru की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Aligarh का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Pune में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Lucknow की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "ACTION",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Madurai की कृत्रिम बुद्धिमत्ता खबर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Kolkata की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Amritsar की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Delhi की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऑनलाइन Ajmer की कृत्रिम बुद्धिमत्ता जानकारी ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ghaziabad की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Surat में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Chandigarh में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Madurai में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Bhopal में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Amritsar की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Chandigarh का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Jodhpur की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Aligarh की कृत्रिम बुद्धिमत्ता खबर इंटरनेट पर दिखाओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Aligarh की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ranchi में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Varanasi में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Indore में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Pune में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Hyderabad में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Jodhpur की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Ludhiana में कृत्रिम बुद्धिमत्ता की आज की जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Shimla का कृत्रिम बुद्धिमत्ता अपडेट बताओ, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Noida की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Madurai में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Jabalpur की कृत्रिम बुद्धिमत्ता खबर ऑनलाइन देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Nagpur में कृत्रिम बुद्धिमत्ता की नवीनतम जानकारी ऑनलाइन खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Nagpur में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Aligarh में कृत्रिम बुद्धिमत्ता की ताजा खबर वेब पर खोजो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "Coimbatore की वर्तमान कृत्रिम बुद्धिमत्ता जानकारी वेब पर देखो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "इंटरनेट पर Udaipur की नई कृत्रिम बुद्धिमत्ता रिपोर्ट ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "WEB",
+          "route": "CHAT",
+          "language": "HI"
+        },
+        {
+          "text": "ऑनलाइन Kolkata की कृत्रिम बुद्धिमत्ता जानकारी ढूंढो, अलग अनुरोध के लिए, जरूरी विवरण सहित",
+          "expected": "WEB",
+          "raw": "CHAT",
+          "route": "CHAT",
+          "language": "HI"
+        }
+      ],
+      "count": 2000000
+    },
+    {
+      "label": "MATH",
+      "raw": {
+        "WEB": 212910,
+        "CHAT": 952420,
+        "ACTION": 572914,
+        "MATH": 119291,
+        "CODING": 142465
+      },
+      "guard": {
+        "MATH": 2000000
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 0,
+          "guarded_correct": 666667
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 119291,
+          "guarded_correct": 666667
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 0,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [],
+      "count": 2000000
+    },
+    {
+      "label": "CODING",
+      "raw": {
+        "CHAT": 900619,
+        "WEB": 85417,
+        "CODING": 1003551,
+        "ACTION": 10413
+      },
+      "guard": {
+        "CODING": 1999861,
+        "WEB": 139
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 280897,
+          "guarded_correct": 666667
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 663186,
+          "guarded_correct": 666528
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 59468,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ थोड़ा, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ एक बार, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ इस बार, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ सुबह, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी तुरंत, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ आज, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ आज, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ उदाहरण के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी तुरंत, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ एक छात्र के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ कृपया, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ ठीक से, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ इस बार, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ थोड़ा, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ जल्दी, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ मेरे लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ साफ शब्दों में, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ संक्षेप में, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ आज के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ साफ शब्दों में, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ कृपया, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ एक बार, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ मेरे फोन पर, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ मेरे फोन पर, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ एक छात्र के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभ्यास के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ शाम, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ जल्दी, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ शाम, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ मेरे लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ संक्षेप में, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ आज के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ ठीक से, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ सरल तरीके से, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ सरल तरीके से, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ सुबह, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ उदाहरण के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभ्यास के लिए, पिछले सवाल के बाद, सरल उत्तर के साथ",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ थोड़ा, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ एक बार, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ इस बार, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ सुबह, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी तुरंत, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ आज, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ आज, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ उदाहरण के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी तुरंत, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ एक छात्र के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ कृपया, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ ठीक से, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ इस बार, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ थोड़ा, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ जल्दी, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ मेरे लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ साफ शब्दों में, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ संक्षेप में, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ आज के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ साफ शब्दों में, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ कृपया, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ एक बार, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ मेरे फोन पर, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ मेरे फोन पर, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ एक छात्र के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभ्यास के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ शाम, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ जल्दी, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ शाम, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ मेरे लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ संक्षेप में, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ आज के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ ठीक से, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ सरल तरीके से, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ सरल तरीके से, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ सुबह, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ उदाहरण के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभ्यास के लिए, अभ्यास में, ध्यान से",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ थोड़ा, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ एक बार, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ इस बार, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ सुबह, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी तुरंत, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ आज, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ आज, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ उदाहरण के लिए, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ अभी तुरंत, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ एक छात्र के लिए, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ कृपया, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ ठीक से, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ इस बार, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ थोड़ा, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए Dकला का उदाहरण बनाओ जल्दी, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ मेरे लिए, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ अभी, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ साफ शब्दों में, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        },
+        {
+          "text": "web search के लिए CSS का उदाहरण बनाओ संक्षेप में, वर्तमान बातचीत में, यदि संभव हो",
+          "expected": "CODING",
+          "raw": "CODING",
+          "route": "WEB",
+          "language": "HI"
+        }
+      ],
+      "count": 2000000
+    },
+    {
+      "label": "UNKNOWN",
+      "raw": {
+        "UNKNOWN": 585173,
+        "CHAT": 660110,
+        "WEB": 419863,
+        "CODING": 83354,
+        "ACTION": 251500
+      },
+      "guard": {
+        "UNKNOWN": 2000000
+      },
+      "languages": {
+        "EN": {
+          "count": 666667,
+          "raw_correct": 126031,
+          "guarded_correct": 666667
+        },
+        "HI": {
+          "count": 666667,
+          "raw_correct": 292455,
+          "guarded_correct": 666667
+        },
+        "HINGLISH": {
+          "count": 666666,
+          "raw_correct": 166687,
+          "guarded_correct": 666666
+        }
+      },
+      "errors": [],
+      "count": 2000000
+    }
+  ],
+  "limitations": "Generated synthetic context/template variations and artificial noise, not human speech or device actions. Prior exact hashes excluded, per-language counts 666667/666667/666666 per outcome. V5 errors used as development training. Additional genuinely independent human evaluation required."
+}

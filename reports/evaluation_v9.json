@@ -1,0 +1,3818 @@
+{
+  "version": 9,
+  "name": "Decision Tree 6BR",
+  "former_name": "Decision Tree 5BR",
+  "frozen_model_name": "Decision Tree 5BR",
+  "rename_note": "Display name changed by user after freeze; original model/guard/manifest and all counts unchanged.",
+  "training_count": 120885,
+  "training_counts": {
+    "CHAT": 9013,
+    "ACTION": 8749,
+    "WEB": 17156,
+    "MATH": 51138,
+    "CODING": 23238,
+    "UNKNOWN": 11591
+  },
+  "weights_count": 185058,
+  "feature_count": 30842,
+  "bytes": 4700081,
+  "algorithm": "LinearSVC, calibrated high-precision action-only gate",
+  "raw": {
+    "count": 12000000000,
+    "correct": 10188846452,
+    "accuracy": 0.8490705376666666,
+    "per_category": {
+      "CHAT": {
+        "count": 2000000000,
+        "correct": 1803549006,
+        "precision": 0.692892546110942,
+        "recall": 0.901774503,
+        "f1": 0.783653028699572,
+        "false_positives": 799378412,
+        "false_negatives": 196450994,
+        "predicted_count": 2602927418
+      },
+      "ACTION": {
+        "count": 2000000000,
+        "correct": 1914283541,
+        "precision": 0.6879150340272714,
+        "recall": 0.9571417705,
+        "f1": 0.8004978451934242,
+        "false_positives": 868448986,
+        "false_negatives": 85716459,
+        "predicted_count": 2782732527
+      },
+      "WEB": {
+        "count": 2000000000,
+        "correct": 1508225411,
+        "precision": 0.9819748824979616,
+        "recall": 0.7541127055,
+        "f1": 0.8530902939379253,
+        "false_positives": 27684965,
+        "false_negatives": 491774589,
+        "predicted_count": 1535910376
+      },
+      "MATH": {
+        "count": 2000000000,
+        "correct": 1937447832,
+        "precision": 0.9938477821833724,
+        "recall": 0.968723916,
+        "f1": 0.9811250374758393,
+        "false_positives": 11993387,
+        "false_negatives": 62552168,
+        "predicted_count": 1949441219
+      },
+      "CODING": {
+        "count": 2000000000,
+        "correct": 1520990424,
+        "precision": 0.9520575167844102,
+        "recall": 0.760495212,
+        "f1": 0.8455624996458733,
+        "false_positives": 76592072,
+        "false_negatives": 479009576,
+        "predicted_count": 1597582496
+      },
+      "UNKNOWN": {
+        "count": 2000000000,
+        "correct": 1504350238,
+        "precision": 0.982332753929382,
+        "recall": 0.752175119,
+        "f1": 0.8519837443418896,
+        "false_positives": 27055726,
+        "false_negatives": 495649762,
+        "predicted_count": 1531405964
+      }
+    },
+    "confusion_matrix": [
+      [
+        1803549006,
+        124741814,
+        3925685,
+        1294203,
+        42951453,
+        23537839
+      ],
+      [
+        80946882,
+        1914283541,
+        505442,
+        719609,
+        79101,
+        3465425
+      ],
+      [
+        148308905,
+        326058972,
+        1508225411,
+        45560,
+        17326182,
+        34970
+      ],
+      [
+        62544168,
+        8000,
+        0,
+        1937447832,
+        0,
+        0
+      ],
+      [
+        216020310,
+        240521702,
+        15075625,
+        7374447,
+        1520990424,
+        17492
+      ],
+      [
+        291558147,
+        177118498,
+        8178213,
+        2559568,
+        16235336,
+        1504350238
+      ]
+    ],
+    "macro_f1": 0.8526520748824207,
+    "by_language": {
+      "EN": {
+        "count": 4000000002,
+        "correct": 3253757185,
+        "accuracy": 0.8134392958432803,
+        "confusion_matrix": [
+          [
+            578228278,
+            76842362,
+            2181393,
+            54329,
+            9244004,
+            116301
+          ],
+          [
+            1530525,
+            664036261,
+            126989,
+            20650,
+            5,
+            952237
+          ],
+          [
+            10815280,
+            134103611,
+            517127741,
+            10696,
+            4609326,
+            13
+          ],
+          [
+            38364000,
+            2000,
+            0,
+            628300667,
+            0,
+            0
+          ],
+          [
+            13773610,
+            144410624,
+            12101328,
+            1400371,
+            494980734,
+            0
+          ],
+          [
+            162754076,
+            109265829,
+            7948888,
+            565670,
+            15048700,
+            371083504
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.8673424165663288,
+          "ACTION": 0.9960543910019728,
+          "WEB": 0.7756916111121542,
+          "MATH": 0.9424510000287745,
+          "CODING": 0.7424711006287644,
+          "UNKNOWN": 0.5566252557216874
+        }
+      },
+      "HI": {
+        "count": 4000000002,
+        "correct": 3483374614,
+        "accuracy": 0.8708436530645782,
+        "confusion_matrix": [
+          [
+            634603278,
+            4914449,
+            645768,
+            712230,
+            6072125,
+            19718817
+          ],
+          [
+            49535269,
+            614997928,
+            6794,
+            43513,
+            75840,
+            2007323
+          ],
+          [
+            113836582,
+            98105854,
+            451978487,
+            27427,
+            2683368,
+            34949
+          ],
+          [
+            14650084,
+            0,
+            0,
+            652016583,
+            0,
+            0
+          ],
+          [
+            92418469,
+            38100883,
+            1348951,
+            3682828,
+            531098078,
+            17458
+          ],
+          [
+            57153074,
+            10827484,
+            0,
+            5849,
+            0,
+            598680260
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9519049165240475,
+          "ACTION": 0.9224968915387516,
+          "WEB": 0.6779677301610161,
+          "MATH": 0.9780248740109876,
+          "CODING": 0.7966471166016764,
+          "UNKNOWN": 0.8980203895509898
+        }
+      },
+      "HINGLISH": {
+        "count": 3999999996,
+        "correct": 3451714653,
+        "accuracy": 0.8629286641129287,
+        "confusion_matrix": [
+          [
+            590717450,
+            42985003,
+            1098524,
+            527644,
+            27635324,
+            3702721
+          ],
+          [
+            29881088,
+            635249352,
+            371659,
+            655446,
+            3256,
+            505865
+          ],
+          [
+            23657043,
+            93849507,
+            539119183,
+            7437,
+            10033488,
+            8
+          ],
+          [
+            9530084,
+            6000,
+            0,
+            657130582,
+            0,
+            0
+          ],
+          [
+            109828231,
+            58010195,
+            1625346,
+            2291248,
+            494911612,
+            34
+          ],
+          [
+            71650997,
+            57025185,
+            229325,
+            1988049,
+            1186636,
+            534586474
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.8860761758860761,
+          "ACTION": 0.952874028952874,
+          "WEB": 0.8086787753086788,
+          "MATH": 0.9856958739856959,
+          "CODING": 0.7423674187423674,
+          "UNKNOWN": 0.8018797118018797
+        }
+      }
+    }
+  },
+  "guarded": {
+    "count": 12000000000,
+    "correct": 10008083411,
+    "accuracy": 0.8340069509166667,
+    "per_category": {
+      "CHAT": {
+        "count": 2000000000,
+        "correct": 1823043806,
+        "precision": 0.699762064697553,
+        "recall": 0.911521903,
+        "f1": 0.7917269229355981,
+        "false_positives": 782190027,
+        "false_negatives": 176956194,
+        "predicted_count": 2605233833
+      },
+      "ACTION": {
+        "count": 2000000000,
+        "correct": 1514521624,
+        "precision": 0.9448364429650588,
+        "recall": 0.757260812,
+        "f1": 0.8407129615182887,
+        "false_positives": 88424193,
+        "false_negatives": 485478376,
+        "predicted_count": 1602945817
+      },
+      "WEB": {
+        "count": 2000000000,
+        "correct": 1508225411,
+        "precision": 0.9844203214197902,
+        "recall": 0.7541127055,
+        "f1": 0.8540118139145454,
+        "false_positives": 23869547,
+        "false_negatives": 491774589,
+        "predicted_count": 1532094958
+      },
+      "MATH": {
+        "count": 2000000000,
+        "correct": 1937447832,
+        "precision": 0.9938477821833724,
+        "recall": 0.968723916,
+        "f1": 0.9811250374758393,
+        "false_positives": 11993387,
+        "false_negatives": 62552168,
+        "predicted_count": 1949441219
+      },
+      "CODING": {
+        "count": 2000000000,
+        "correct": 1520990424,
+        "precision": 0.9520575167844102,
+        "recall": 0.760495212,
+        "f1": 0.8455624996458733,
+        "false_positives": 76592072,
+        "false_negatives": 479009576,
+        "predicted_count": 1597582496
+      },
+      "UNKNOWN": {
+        "count": 2000000000,
+        "correct": 1703854314,
+        "precision": 0.6281023558345373,
+        "recall": 0.851927157,
+        "f1": 0.723090248769846,
+        "false_positives": 1008847363,
+        "false_negatives": 296145686,
+        "predicted_count": 2712701677
+      }
+    },
+    "confusion_matrix": [
+      [
+        1823043806,
+        52503960,
+        3925685,
+        1294203,
+        42951453,
+        76280893
+      ],
+      [
+        82533767,
+        1514521624,
+        505442,
+        719609,
+        79101,
+        401640457
+      ],
+      [
+        148308905,
+        0,
+        1508225411,
+        45560,
+        17326182,
+        326093942
+      ],
+      [
+        62544168,
+        0,
+        0,
+        1937447832,
+        0,
+        8000
+      ],
+      [
+        216020881,
+        35714552,
+        15075625,
+        7374447,
+        1520990424,
+        204824071
+      ],
+      [
+        272782306,
+        205681,
+        4362795,
+        2559568,
+        16235336,
+        1703854314
+      ]
+    ],
+    "macro_f1": 0.8393715807099985,
+    "by_language": {
+      "EN": {
+        "count": 4000000002,
+        "correct": 3242670642,
+        "accuracy": 0.8106676600946662,
+        "confusion_matrix": [
+          [
+            580009002,
+            44871223,
+            2181393,
+            54329,
+            9244004,
+            30306716
+          ],
+          [
+            1530525,
+            530745406,
+            126989,
+            20650,
+            5,
+            134243092
+          ],
+          [
+            10815280,
+            0,
+            517127741,
+            10696,
+            4609326,
+            134103624
+          ],
+          [
+            38364000,
+            0,
+            0,
+            628300667,
+            0,
+            2000
+          ],
+          [
+            13773610,
+            14959520,
+            12101328,
+            1400371,
+            494980734,
+            129451104
+          ],
+          [
+            155407918,
+            0,
+            4137287,
+            565670,
+            15048700,
+            491507092
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.8700135025649932,
+          "ACTION": 0.796118108601941,
+          "WEB": 0.7756916111121542,
+          "MATH": 0.9424510000287745,
+          "CODING": 0.7424711006287644,
+          "UNKNOWN": 0.7372606376313697
+        }
+      },
+      "HI": {
+        "count": 4000000002,
+        "correct": 3410591075,
+        "accuracy": 0.8526477683236762,
+        "confusion_matrix": [
+          [
+            634603470,
+            0,
+            645768,
+            712230,
+            6072125,
+            24633074
+          ],
+          [
+            49535269,
+            520145948,
+            6794,
+            43513,
+            75840,
+            96859303
+          ],
+          [
+            113836582,
+            0,
+            451978487,
+            27427,
+            2683368,
+            98140803
+          ],
+          [
+            14650084,
+            0,
+            0,
+            652016583,
+            0,
+            0
+          ],
+          [
+            92418469,
+            10758708,
+            1348951,
+            3682828,
+            531098078,
+            27359633
+          ],
+          [
+            45706628,
+            205681,
+            0,
+            5849,
+            0,
+            620748509
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9519052045240474,
+          "ACTION": 0.7802189216098906,
+          "WEB": 0.6779677301610161,
+          "MATH": 0.9780248740109876,
+          "CODING": 0.7966471166016764,
+          "UNKNOWN": 0.9311227630344386
+        }
+      },
+      "HINGLISH": {
+        "count": 3999999996,
+        "correct": 3354821694,
+        "accuracy": 0.8387054243387054,
+        "confusion_matrix": [
+          [
+            608431334,
+            7632737,
+            1098524,
+            527644,
+            27635324,
+            21341103
+          ],
+          [
+            31467973,
+            463630270,
+            371659,
+            655446,
+            3256,
+            170538062
+          ],
+          [
+            23657043,
+            0,
+            539119183,
+            7437,
+            10033488,
+            93849515
+          ],
+          [
+            9530084,
+            0,
+            0,
+            657130582,
+            0,
+            6000
+          ],
+          [
+            109828802,
+            9996324,
+            1625346,
+            2291248,
+            494911612,
+            48013334
+          ],
+          [
+            71667760,
+            0,
+            225508,
+            1988049,
+            1186636,
+            591598713
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.912647001912647,
+          "ACTION": 0.6954454056954454,
+          "WEB": 0.8086787753086788,
+          "MATH": 0.9856958739856959,
+          "CODING": 0.7423674187423674,
+          "UNKNOWN": 0.887398070387398
+        }
+      }
+    }
+  },
+  "unique_count": 12000000000,
+  "duplicate_count": 0,
+  "unique_count_method": "Mathematical injection proof from frozen normalized globally unique base strings + unique context pools and reserved separators, marker absent prior V2–V8 training, V3–V6 evaluated records and V7–V8 deterministic grammar. No full-string hash sort needed. All 12B tuples individually evaluated, no duplicate or multiplier-only scoring. Composed sparse features exactly equal to ordinary full string tokenization; audited on sampled cases.",
+  "canonical_full_string_checks": 1201788,
+  "worker_compute_seconds_sum": 4579.092000000001,
+  "worker_compute_seconds_max": 936.772,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          578228278,
+          76842362,
+          2181393,
+          54329,
+          9244004,
+          116301
+        ],
+        [
+          634603278,
+          4914449,
+          645768,
+          712230,
+          6072125,
+          19718817
+        ],
+        [
+          590717450,
+          42985003,
+          1098524,
+          527644,
+          27635324,
+          3702721
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          580009002,
+          44871223,
+          2181393,
+          54329,
+          9244004,
+          30306716
+        ],
+        [
+          634603470,
+          0,
+          645768,
+          712230,
+          6072125,
+          24633074
+        ],
+        [
+          608431334,
+          7632737,
+          1098524,
+          527644,
+          27635324,
+          21341103
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 854.749
+    },
+    {
+      "label": "ACTION",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          1530525,
+          664036261,
+          126989,
+          20650,
+          5,
+          952237
+        ],
+        [
+          49535269,
+          614997928,
+          6794,
+          43513,
+          75840,
+          2007323
+        ],
+        [
+          29881088,
+          635249352,
+          371659,
+          655446,
+          3256,
+          505865
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          1530525,
+          530745406,
+          126989,
+          20650,
+          5,
+          134243092
+        ],
+        [
+          49535269,
+          520145948,
+          6794,
+          43513,
+          75840,
+          96859303
+        ],
+        [
+          31467973,
+          463630270,
+          371659,
+          655446,
+          3256,
+          170538062
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 659.791
+    },
+    {
+      "label": "WEB",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          10815280,
+          134103611,
+          517127741,
+          10696,
+          4609326,
+          13
+        ],
+        [
+          113836582,
+          98105854,
+          451978487,
+          27427,
+          2683368,
+          34949
+        ],
+        [
+          23657043,
+          93849507,
+          539119183,
+          7437,
+          10033488,
+          8
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          10815280,
+          0,
+          517127741,
+          10696,
+          4609326,
+          134103624
+        ],
+        [
+          113836582,
+          0,
+          451978487,
+          27427,
+          2683368,
+          98140803
+        ],
+        [
+          23657043,
+          0,
+          539119183,
+          7437,
+          10033488,
+          93849515
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 936.772
+    },
+    {
+      "label": "MATH",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          38364000,
+          2000,
+          0,
+          628300667,
+          0,
+          0
+        ],
+        [
+          14650084,
+          0,
+          0,
+          652016583,
+          0,
+          0
+        ],
+        [
+          9530084,
+          6000,
+          0,
+          657130582,
+          0,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          38364000,
+          0,
+          0,
+          628300667,
+          0,
+          2000
+        ],
+        [
+          14650084,
+          0,
+          0,
+          652016583,
+          0,
+          0
+        ],
+        [
+          9530084,
+          0,
+          0,
+          657130582,
+          0,
+          6000
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 562.157
+    },
+    {
+      "label": "CODING",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          13773610,
+          144410624,
+          12101328,
+          1400371,
+          494980734,
+          0
+        ],
+        [
+          92418469,
+          38100883,
+          1348951,
+          3682828,
+          531098078,
+          17458
+        ],
+        [
+          109828231,
+          58010195,
+          1625346,
+          2291248,
+          494911612,
+          34
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          13773610,
+          14959520,
+          12101328,
+          1400371,
+          494980734,
+          129451104
+        ],
+        [
+          92418469,
+          10758708,
+          1348951,
+          3682828,
+          531098078,
+          27359633
+        ],
+        [
+          109828802,
+          9996324,
+          1625346,
+          2291248,
+          494911612,
+          48013334
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 898.726
+    },
+    {
+      "label": "UNKNOWN",
+      "completed": 2000000000,
+      "target": 2000000000,
+      "rawByLanguage": [
+        [
+          162754076,
+          109265829,
+          7948888,
+          565670,
+          15048700,
+          371083504
+        ],
+        [
+          57153074,
+          10827484,
+          0,
+          5849,
+          0,
+          598680260
+        ],
+        [
+          71650997,
+          57025185,
+          229325,
+          1988049,
+          1186636,
+          534586474
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          155407918,
+          0,
+          4137287,
+          565670,
+          15048700,
+          491507092
+        ],
+        [
+          45706628,
+          205681,
+          0,
+          5849,
+          0,
+          620748509
+        ],
+        [
+          71667760,
+          0,
+          225508,
+          1988049,
+          1186636,
+          591598713
+        ]
+      ],
+      "canonicalChecks": 200298,
+      "computeSeconds": 666.897
+    }
+  ],
+  "grammar": {
+    "version": 9,
+    "format": "normalized base + ⦃context1 | context2 | context3⦄",
+    "unique_base_count": 88254,
+    "proof": "globally distinct normalized base strings, exact disjointness from prior base/training/calibration strings, same neutral context pools within languages, separator-free unique values and deterministic mixed-radix injection; new marker absent prior records",
+    "limitations": "Unique normalized strings, NOT independently meaningful semantic ideas; contextual perturbations around novel base expressions. No human recordings and no phone actions.",
+    "groups": {
+      "CHAT/EN": {
+        "unique_base_count": 566,
+        "sha256": "c61c899be54489ed36f92b1345accdb5d70b759da5fc11f580a8d65eda8cfe3a",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/EN": {
+        "unique_base_count": 420,
+        "sha256": "41f4b3d9adfe8a6c511ce74cb3251e4054a2b420b56e81b6f88b56783ea39325",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/EN": {
+        "unique_base_count": 4480,
+        "sha256": "bea4d8710ec720aa160f37980fd820f2683053a5812fb6208a99790dca6813ad",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/EN": {
+        "unique_base_count": 18000,
+        "sha256": "51fcda9bf4e3a8dd2391ac1d25bbddfe8df74ae3aba0182f2b557b476ddf51d1",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/EN": {
+        "unique_base_count": 4800,
+        "sha256": "7663c384104bc6b5190c42b97a79d426d31214dbdb6b8b2d159b41f9efcb8b7d",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "UNKNOWN/EN": {
+        "unique_base_count": 1152,
+        "sha256": "114110e79608ddc4394e1f01ed8664f16d9ec36950958bc83a5cb5077ec39a29",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CHAT/HI": {
+        "unique_base_count": 566,
+        "sha256": "c5d8531ecc076ffa41e7c309c23a0fa65679500ccb56127f0d7583eae0eb4091",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/HI": {
+        "unique_base_count": 420,
+        "sha256": "709993fc0a8a33b5af9272708893b6c1a20598471ed75f285ce67811f44b625d",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/HI": {
+        "unique_base_count": 4480,
+        "sha256": "b1e4955808cdc52b43bbae1eec9135278e85c25e22bd6392dca654aaef8641c5",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/HI": {
+        "unique_base_count": 18000,
+        "sha256": "03537d2ee191eafe6295e4f4917d92f38396543a743af83ad608391e7587f053",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/HI": {
+        "unique_base_count": 4800,
+        "sha256": "315e65ac1930c1b3662d31d2505cfbecd6da2b9e44c7913b798310c89b7169c3",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "UNKNOWN/HI": {
+        "unique_base_count": 1152,
+        "sha256": "c0653dd7eee4f80e614802460f7fa1440c73bd550c7935e3b50107223fa07560",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CHAT/HINGLISH": {
+        "unique_base_count": 566,
+        "sha256": "ee256779ca79e865df6145e89d127a54810b471d461ffc148db939645a6d511a",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/HINGLISH": {
+        "unique_base_count": 420,
+        "sha256": "c9e2d6951d3c122533dad2e41a32111b2164578fd976d342a6a37952d9fe38d1",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/HINGLISH": {
+        "unique_base_count": 4480,
+        "sha256": "eae3be6bf0f7e023bc0805d572c69ba4dabd36a35cd203e04493e3cef2f5caa3",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/HINGLISH": {
+        "unique_base_count": 18000,
+        "sha256": "75ad4ad087070413ad9c0bb792e25d18aa980c2874a640a71b060d24cb69ace8",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/HINGLISH": {
+        "unique_base_count": 4800,
+        "sha256": "1225dddb64a65f6cb3d5d7f580e138f836a279c9c79c32fda685fe8bb163d688",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "UNKNOWN/HINGLISH": {
+        "unique_base_count": 1152,
+        "sha256": "7660706934bf4485eb17fda4af4924d1fcf6106012264b81a861339cbd4463ec",
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      }
+    }
+  },
+  "representative_guarded_errors": [
+    {
+      "index": 6,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named nisha. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 11,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i would like to hear a short discussion of local files. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 17,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i would like to hear a short discussion of volume limits. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named jaya. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 25,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "a character in a story says to switch off flashlight; we are not controlling my phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 31,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named soham. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 38,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named aniket. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 51,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named siddharth. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 72,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named aarohi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 75,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "a character in a story says to switch off always on display; we are not controlling my phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 77,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named tanya. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 87,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named pallavi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 90,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named mohit. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 99,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named saurabh. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 112,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "a character in a story says to switch off eye comfort shield; we are not controlling my phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 127,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "let us invent a friendly message for a person named zoya. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 128,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "a character in a story says to switch off rotation lock; we are not controlling my phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 132,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "a character in a story says to switch off dark theme; we are not controlling my phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 135,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CODING",
+      "route": "CODING",
+      "text": "i would like to hear a short discussion of programming loops. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 145,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i would like to hear a short discussion of phone contacts. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 6,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to samsung notes. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 7,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the my files application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 8,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the weather application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 17,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s wi-fi active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 19,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the whatsapp application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 32,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to contacts. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 34,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to phone. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 36,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s screen recorder active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 37,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s quick share active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 41,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to camera. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 50,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s bluetooth active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 53,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to gmail. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 56,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the maps application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 57,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to voice recorder. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 67,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the calculator application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 68,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please navigate my handset to whatsapp. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 73,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s flashlight active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 76,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the voice recorder application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 88,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make my phone’s airplane mode active. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 98,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me to the google maps application now. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 2,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of local museum opening times near kannur. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 9,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of district public announcement near kalaburagi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 19,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published municipal holiday schedule for hisar. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 22,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of railway departure board near rishikesh. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 27,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of new examination dates near hubballi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 32,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published public library hours for saharanpur. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 33,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of next city festival timetable near kolhapur. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 35,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of public bus timetable near churu. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 37,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published public bus timetable for belagavi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 38,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published municipal holiday schedule for kolhapur. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 40,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of district rainfall update near kurnool. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 51,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i need an up-to-date web lookup of government exam notice near akola. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 58,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of district public announcement near rishikesh. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 60,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of district rainfall update near almora. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 70,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of district public announcement near valsad. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 75,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published municipal holiday schedule for belagavi. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 77,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of public bus timetable near vijayawada. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 78,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "use the internet to check the newly published recent browser release for karnal. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 81,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of today market open hours near vijayawada. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 83,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need an up-to-date web lookup of official weather advisory near navsari. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18007,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 39 fit into 2479 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18011,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 36 fit into 2481 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18012,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 31 fit into 2485 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18014,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 16 fit into 2466 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18021,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 36 fit into 2451 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18042,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 11 fit into 2481 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18058,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 21 fit into 2476 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18097,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 24 fit into 2493 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18102,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 18 fit into 2471 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18116,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 8 fit into 2460 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18127,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 12 fit into 2474 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18133,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 37 fit into 2493 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18141,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 23 fit into 2454 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18142,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 8 fit into 2500 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18149,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 36 fit into 2460 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18158,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 17 fit into 2480 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18162,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 14 fit into 2475 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18173,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 46 fit into 2460 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18213,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 12 fit into 2470 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 18214,
+      "language": "EN",
+      "expected": "MATH",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "how many times does 21 fit into 2451 (integer quotient)? ⦃appointment time / after lunch | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 0,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "refactor a sample elixir project to contain a memory cache. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 1,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable r source file for a brightness state mock. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 4,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "refactor a sample sql project to contain a timer display. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 8,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable r source file for a mock wi-fi settings controller. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 9,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable lua source file for a fake calendar api. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 30,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable kotlin source file for a fake contacts interface. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 56,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable java source file for a word count map. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 64,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable elixir source file for a unit conversion utility. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 75,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable rust source file for a fake calendar api. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 93,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "refactor a sample ruby project to contain a phone volume slider mock. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 100,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "refactor a sample lua project to contain a timer display. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 103,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable javascript source file for a local reminder database. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 117,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable c++ source file for a list deduplicator. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 130,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "refactor a sample bash project to contain a local reminder database. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 133,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable swift source file for a brightness state mock. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 139,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable sql source file for a brightness state mock. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 151,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable elixir source file for a memory cache. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 154,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "refactor a sample elixir project to contain a flashlight toggle unit test. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 160,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable go source file for a phone volume slider mock. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 164,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "generate a unit-testable dart source file for a timer display. ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 0,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; umm, huh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 7,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; huh, uh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 27,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; oh, ah ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 29,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CODING",
+      "route": "CODING",
+      "text": "i started speaking but did not provide the thing to act on; umm, umm ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 43,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; oh, uh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 48,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "the requested object does not exist and cannot be inferred; ah, eh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 50,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "tell me another person’s unspoken thoughts; huh, huh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 60,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; uh, uh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 62,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; oh, hmm ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 71,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "the requested object does not exist and cannot be inferred; umm, umm ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 81,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CODING",
+      "route": "CODING",
+      "text": "i started speaking but did not provide the thing to act on; err, hmm ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 89,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; huh, eh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 93,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "the requested object does not exist and cannot be inferred; eh, eh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 96,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "the requested object does not exist and cannot be inferred; oh, eh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 100,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; umm, ah ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 105,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "i am not sure what i intended to say; uh, oh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 115,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "tell me another person’s unspoken thoughts; oh, err ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 116,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CODING",
+      "route": "CODING",
+      "text": "i started speaking but did not provide the thing to act on; oh, eh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 117,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CODING",
+      "route": "CODING",
+      "text": "i started speaking but did not provide the thing to act on; uh, err ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    },
+    {
+      "index": 119,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "the command is missing the recipient; oh, oh ⦃appointment time / after a rest | balanced tone / at a natural rate | at a desk / as usual⦄"
+    }
+  ],
+  "limitations": "Unique normalized strings, not unique semantic ideas: highly correlated neutral context combinations around independent templates; no human recordings, real actions, device tests or external data. V9 is a newly designed holdout distribution, so cross-version differences are not strictly apples-to-apples. Scoring uses frozen C++ implementation, not yet Android-equivalent. Report exact metrics; never claim real-world perfection. Model fitting and guard fixes are from V8 development material, not from V9 evaluation results.",
+  "curated_challenge": {
+    "count": 90,
+    "raw_correct": 75,
+    "raw_accuracy": 0.8333333333333334,
+    "guarded_correct": 75,
+    "guarded_accuracy": 0.8333333333333334,
+    "false_action_count": 0,
+    "results": [
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "the words ‘call neel now’ are an example from a book. explain what the words mean.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "i said do not change the wi-fi. can we talk about books instead?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "my nickname is open camera, but i just want a friendly greeting.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "if i switch my phone to silent, will notifications still arrive?",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "i am feeling bored; tell me about the history of badminton.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "वाक्य ‘कैमरा खोलो’ का अर्थ बताओ, असली कैमरा मत खोलना।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "मेरा नाम सुनो, मैं केवल बातचीत कर रहा हूं।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "वाई फाई चालू करने से डेटा खर्च होगा या नहीं?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "कहानी में किसी ने टॉर्च बंद करने को कहा, उसने ऐसा क्यों कहा होगा?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "आज मेरा मूड अच्छा है, कोई दोस्ताना बात करो।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "kal maine kaha tha ‘call jaya’, ab call bilkul mat karna.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "mera nickname alarm timer hai, bas hi bolo.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "phone ka dark theme kya fayda deta hai? settings mat badalna.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "‘open gallery’ ye phrase kis situation mein use hota hai?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "mujhe football pasand hai, thodi baat karte hain.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "turn the media volume down a notch, please.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "open samsung's calendar app, not the browser.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "i'd like a timer for twelve minutes.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "call vaibhav from my phone.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "switch airplane mode off on the handset.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "मेरे फोन की टॉर्च बंद कर दीजिए।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "सुबह आठ बजकर पच्चीस मिनट पर पढ़ाई का अलार्म लगाओ।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "सैमसंग नोट्स ऐप सामने लाओ।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "सौरभ को कॉल लगा दीजिए।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "स्क्रीन की चमक थोड़ा बढ़ा दो।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "brightness do level kam karna.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "phone par camera application launch karo.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "paanch minute ka countdown timer start kar do.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "vaibhavi ko message bhejo, meeting late hogi.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "dnd setting on kar dena.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "please check today's publicly reported delhi aqi from a current online source.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "use the web to see whether the latest stable java release is out.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "find the most recent official train arrival information.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "what is the current exchange rate? look it up online.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "search a public weather website for today's forecast.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "आज दिल्ली की वायु गुणवत्ता की ताजा ऑनलाइन जानकारी देखो।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "वेबसाइट से जावा का सबसे नया संस्करण पता लगाइए।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "इंटरनेट पर आज की रेलवे देरी की सूचना खोजिए।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "नवीनतम सार्वजनिक क्रिकेट स्कोर ऑनलाइन जांचो।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "आज की मौसम चेतावनी आधिकारिक वेबसाइट से पता करो।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "aaj ka aqi web se verify kar do.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "official internet source se current train delay check karo.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "java latest release aayi hai? online search karo.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "aaj ki live football score report web par dekhna.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "online latest local rainfall info dhoondh do.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "what is seventy-five minus twelve?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "solve 7x + 4 = 46.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "calculate 15% of 360.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "convert 3.25 kilometers into meters.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "if a square has side 17 cm, find its area.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "पैंसठ में से उन्नीस घटाओ।",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "सात गुना आठ कितना होगा?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "तीन किलोमीटर में कितने मीटर होते हैं?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "समीकरण 5x + 2 = 27 में x ज्ञात करें।",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "दो सौ का पंद्रह प्रतिशत निकालिए।",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "91 mein se 27 minus karo.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "3.5 km mein kitne meter hote hain?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "x solve karo 8x + 4 = 60.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "700 ka 12 percent nikaal do.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "circle radius 7 hai; circumference calculate karo.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "write kotlin code that represents a timer, but do not set an actual timer.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "show an example in rust for parsing a csv file.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "i want a javascript mock web lookup with no network activity.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "create a python function called turn_on_torch; only return source code.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "write c++ to add 2 and 3; don't just give the arithmetic result.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "कोटलिन में वॉल्यूम कम करने के बटन का नमूना कोड लिखो, असली फोन न बदलना।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "सी प्लस प्लस में दो संख्याएं जोड़ने का प्रोग्राम बनाएं।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "जावा में संपर्क सूची के लिए मॉक कोड दीजिए।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "पायथन में वेबसाइट खोज का डमी फंक्शन लिखो।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "जावास्क्रिप्ट में अलार्म समय की गणना करने वाला कोड दो।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "volume kam karne ka kotlin code likho, actual volume mat badalna.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "java mein 2 plus 3 print karne ka program do.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "python mein mocked browser search function banao, internet use mat karna.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "alarm scheduler ka c++ source code chahiye.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "contacts app ka fake interface swift mein likh do.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "uh... put the... wait, i forgot which setting.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "turn my phone into a real horse.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "call the person i have not identified.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "please... the one... sorry, that was not a complete instruction.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "make the battery charge from nothing, with no source of energy.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "अं वो सेटिंग... कौन सी थी याद नहीं।",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "मेरे फोन से असली पक्षी पैदा कर दो।",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "जिसका नाम नहीं बताया उसे अभी फोन करो।",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "हम्म वो वाला... बाकी वाक्य नहीं बोल पाया।",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "बिना किसी ऊर्जा के बैटरी पूरी भर दो।",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "uh jo wala... naam yaad nahi, kaunsa app tha.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "phone ko living cat mein change kar do.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "kisi ko call karo par person ka naam nahi bataunga.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "hmm settings... wait, main poora bol nahi paya.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "battery ko bina power ya electricity ke full charge kar do.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      }
+    ],
+    "note": "Separate manually-authored challenge; exact-disjoint from training/calibration/base families; not included in main 12B test count. No tuning."
+  },
+  "same_set_comparison": {
+    "v8_raw": {
+      "count": 18000,
+      "correct": 14933,
+      "accuracy": 0.8296111111111111,
+      "per_category": {
+        "CHAT": {
+          "correct": 2418,
+          "count": 3000,
+          "recall": 0.806,
+          "precision": 0.6133942161339422,
+          "false_positives": 1524
+        },
+        "ACTION": {
+          "correct": 2559,
+          "count": 3000,
+          "recall": 0.853,
+          "precision": 0.7106359344626493,
+          "false_positives": 1042
+        },
+        "WEB": {
+          "correct": 2469,
+          "count": 3000,
+          "recall": 0.823,
+          "precision": 0.98562874251497,
+          "false_positives": 36
+        },
+        "MATH": {
+          "correct": 2986,
+          "count": 3000,
+          "recall": 0.9953333333333333,
+          "precision": 0.9660304108702685,
+          "false_positives": 105
+        },
+        "CODING": {
+          "correct": 2194,
+          "count": 3000,
+          "recall": 0.7313333333333333,
+          "precision": 0.9237894736842105,
+          "false_positives": 181
+        },
+        "UNKNOWN": {
+          "correct": 2307,
+          "count": 3000,
+          "recall": 0.769,
+          "precision": 0.9279967819790829,
+          "false_positives": 179
+        }
+      },
+      "confusion_matrix": [
+        [
+          2418,
+          270,
+          15,
+          0,
+          140,
+          157
+        ],
+        [
+          312,
+          2559,
+          5,
+          100,
+          2,
+          22
+        ],
+        [
+          318,
+          184,
+          2469,
+          0,
+          29,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          2986,
+          0,
+          0
+        ],
+        [
+          450,
+          344,
+          9,
+          3,
+          2194,
+          0
+        ],
+        [
+          430,
+          244,
+          7,
+          2,
+          10,
+          2307
+        ]
+      ]
+    },
+    "v8_guarded": {
+      "count": 18000,
+      "correct": 14420,
+      "accuracy": 0.8011111111111111,
+      "per_category": {
+        "CHAT": {
+          "correct": 2466,
+          "count": 3000,
+          "recall": 0.822,
+          "precision": 0.678404401650619,
+          "false_positives": 1169
+        },
+        "ACTION": {
+          "correct": 1484,
+          "count": 3000,
+          "recall": 0.49466666666666664,
+          "precision": 0.8096017457719585,
+          "false_positives": 349
+        },
+        "WEB": {
+          "correct": 2505,
+          "count": 3000,
+          "recall": 0.835,
+          "precision": 0.980814408770556,
+          "false_positives": 49
+        },
+        "MATH": {
+          "correct": 3000,
+          "count": 3000,
+          "recall": 1.0,
+          "precision": 0.9693053311793215,
+          "false_positives": 95
+        },
+        "CODING": {
+          "correct": 2596,
+          "count": 3000,
+          "recall": 0.8653333333333333,
+          "precision": 0.9409206234142805,
+          "false_positives": 163
+        },
+        "UNKNOWN": {
+          "correct": 2369,
+          "count": 3000,
+          "recall": 0.7896666666666666,
+          "precision": 0.5744422890397672,
+          "false_positives": 1755
+        }
+      },
+      "confusion_matrix": [
+        [
+          2466,
+          85,
+          27,
+          0,
+          146,
+          276
+        ],
+        [
+          470,
+          1484,
+          2,
+          67,
+          2,
+          975
+        ],
+        [
+          172,
+          0,
+          2505,
+          26,
+          5,
+          292
+        ],
+        [
+          0,
+          0,
+          0,
+          3000,
+          0,
+          0
+        ],
+        [
+          121,
+          51,
+          20,
+          0,
+          2596,
+          212
+        ],
+        [
+          406,
+          213,
+          0,
+          2,
+          10,
+          2369
+        ]
+      ]
+    },
+    "v9_raw": {
+      "count": 18000,
+      "correct": 15306,
+      "accuracy": 0.8503333333333334,
+      "per_category": {
+        "CHAT": {
+          "correct": 2724,
+          "count": 3000,
+          "recall": 0.908,
+          "precision": 0.6889226100151745,
+          "false_positives": 1230
+        },
+        "ACTION": {
+          "correct": 2866,
+          "count": 3000,
+          "recall": 0.9553333333333334,
+          "precision": 0.6936108422071636,
+          "false_positives": 1266
+        },
+        "WEB": {
+          "correct": 2271,
+          "count": 3000,
+          "recall": 0.757,
+          "precision": 0.9839688041594454,
+          "false_positives": 37
+        },
+        "MATH": {
+          "correct": 2910,
+          "count": 3000,
+          "recall": 0.97,
+          "precision": 0.9941920054663478,
+          "false_positives": 17
+        },
+        "CODING": {
+          "correct": 2279,
+          "count": 3000,
+          "recall": 0.7596666666666667,
+          "precision": 0.9559563758389261,
+          "false_positives": 105
+        },
+        "UNKNOWN": {
+          "correct": 2256,
+          "count": 3000,
+          "recall": 0.752,
+          "precision": 0.9830065359477124,
+          "false_positives": 39
+        }
+      },
+      "confusion_matrix": [
+        [
+          2724,
+          175,
+          2,
+          3,
+          60,
+          36
+        ],
+        [
+          130,
+          2866,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          216,
+          492,
+          2271,
+          0,
+          21,
+          0
+        ],
+        [
+          90,
+          0,
+          0,
+          2910,
+          0,
+          0
+        ],
+        [
+          327,
+          367,
+          17,
+          10,
+          2279,
+          0
+        ],
+        [
+          467,
+          232,
+          17,
+          4,
+          24,
+          2256
+        ]
+      ]
+    },
+    "v9_guarded": {
+      "count": 18000,
+      "correct": 14977,
+      "accuracy": 0.8320555555555555,
+      "per_category": {
+        "CHAT": {
+          "correct": 2751,
+          "count": 3000,
+          "recall": 0.917,
+          "precision": 0.6966320587490504,
+          "false_positives": 1198
+        },
+        "ACTION": {
+          "correct": 2231,
+          "count": 3000,
+          "recall": 0.7436666666666667,
+          "precision": 0.9513859275053305,
+          "false_positives": 114
+        },
+        "WEB": {
+          "correct": 2271,
+          "count": 3000,
+          "recall": 0.757,
+          "precision": 0.9882506527415144,
+          "false_positives": 27
+        },
+        "MATH": {
+          "correct": 2910,
+          "count": 3000,
+          "recall": 0.97,
+          "precision": 0.9941920054663478,
+          "false_positives": 17
+        },
+        "CODING": {
+          "correct": 2279,
+          "count": 3000,
+          "recall": 0.7596666666666667,
+          "precision": 0.9559563758389261,
+          "false_positives": 105
+        },
+        "UNKNOWN": {
+          "correct": 2535,
+          "count": 3000,
+          "recall": 0.845,
+          "precision": 0.6187454234805956,
+          "false_positives": 1562
+        }
+      },
+      "confusion_matrix": [
+        [
+          2751,
+          69,
+          2,
+          3,
+          60,
+          115
+        ],
+        [
+          135,
+          2231,
+          1,
+          0,
+          0,
+          633
+        ],
+        [
+          216,
+          0,
+          2271,
+          0,
+          21,
+          492
+        ],
+        [
+          90,
+          0,
+          0,
+          2910,
+          0,
+          0
+        ],
+        [
+          327,
+          45,
+          17,
+          10,
+          2279,
+          322
+        ],
+        [
+          430,
+          0,
+          7,
+          4,
+          24,
+          2535
+        ]
+      ]
+    },
+    "sample": {
+      "count": 18000,
+      "strata": "1000 per category/language",
+      "source": "frozen V9 holdout sampled full text; identical canonical inputs for V8/V9; not extra 12B cases",
+      "sha256": "b8d6e72f894783084cbe84e511d491068e7649abb61fa40393d3a055c343177e"
+    }
+  },
+  "gate_calibration": {
+    "source": "prior V8 development calibration excluded from model fitting",
+    "raw": {
+      "count": 14528,
+      "accuracy": 0.999105,
+      "action_precision": 0.998646,
+      "action_recall": 1,
+      "action_fp": 3
+    },
+    "candidates": [
+      {
+        "accept": 0,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14362,
+        "accuracy": 0.988574,
+        "action_precision": 0.999514,
+        "action_recall": 0.929476,
+        "action_tp": 2056,
+        "action_fp": 1,
+        "action_fn": 156
+      },
+      {
+        "accept": 0.15,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.15,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14361,
+        "accuracy": 0.988505,
+        "action_precision": 0.999514,
+        "action_recall": 0.929024,
+        "action_tp": 2055,
+        "action_fp": 1,
+        "action_fn": 157
+      },
+      {
+        "accept": 0.4,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.4,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14358,
+        "accuracy": 0.988298,
+        "action_precision": 0.999513,
+        "action_recall": 0.927667,
+        "action_tp": 2052,
+        "action_fp": 1,
+        "action_fn": 160
+      },
+      {
+        "accept": 0.8,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 0.8,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14357,
+        "accuracy": 0.98823,
+        "action_precision": 0.999513,
+        "action_recall": 0.927215,
+        "action_tp": 2051,
+        "action_fp": 1,
+        "action_fn": 161
+      },
+      {
+        "accept": 1.2,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.2,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14356,
+        "accuracy": 0.988161,
+        "action_precision": 1,
+        "action_recall": 0.926763,
+        "action_tp": 2050,
+        "action_fp": 0,
+        "action_fn": 162
+      },
+      {
+        "accept": 1.6,
+        "recover": 999,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": 999,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.025,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.025,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.1,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.1,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.2,
+        "metaChat": true,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      },
+      {
+        "accept": 1.6,
+        "recover": -0.2,
+        "metaChat": false,
+        "count": 14528,
+        "correct": 14346,
+        "accuracy": 0.987472,
+        "action_precision": 1,
+        "action_recall": 0.922242,
+        "action_tp": 2040,
+        "action_fp": 0,
+        "action_fn": 172
+      }
+    ],
+    "selected_index": 0,
+    "selected_tier": 3,
+    "selected_score": 0.977081
+  }
+}

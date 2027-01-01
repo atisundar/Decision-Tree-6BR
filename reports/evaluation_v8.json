@@ -1,0 +1,2360 @@
+{
+  "version": 8,
+  "name": "Decision Tree 5BR",
+  "training_count": 85539,
+  "training_counts": {
+    "CHAT": 6087,
+    "ACTION": 6209,
+    "WEB": 10383,
+    "MATH": 35920,
+    "CODING": 18193,
+    "UNKNOWN": 8747
+  },
+  "weights_count": 83166,
+  "feature_count": 13860,
+  "bytes": 2157115,
+  "algorithm": "LinearSVC + explicit guarded routing",
+  "raw": {
+    "count": 3000000000,
+    "correct": 2759277256,
+    "accuracy": 0.9197590853333333,
+    "per_category": {
+      "CHAT": {
+        "count": 500000000,
+        "correct": 402527456,
+        "precision": 0.841372832579901,
+        "recall": 0.805054912,
+        "f1": 0.8228133107227666,
+        "false_positives": 75890007,
+        "false_negatives": 97472544,
+        "predicted_count": 478417463
+      },
+      "ACTION": {
+        "count": 500000000,
+        "correct": 426971883,
+        "precision": 0.8591579647584322,
+        "recall": 0.853943766,
+        "f1": 0.8565429301036268,
+        "false_positives": 69993635,
+        "false_negatives": 73028117,
+        "predicted_count": 496965518
+      },
+      "WEB": {
+        "count": 500000000,
+        "correct": 470690488,
+        "precision": 0.991722828048404,
+        "recall": 0.941380976,
+        "f1": 0.965896401253277,
+        "false_positives": 3928503,
+        "false_negatives": 29309512,
+        "predicted_count": 474618991
+      },
+      "MATH": {
+        "count": 500000000,
+        "correct": 500000000,
+        "precision": 0.9211472527943831,
+        "recall": 1.0,
+        "f1": 0.9589553861158105,
+        "false_positives": 42801380,
+        "false_negatives": 0,
+        "predicted_count": 542801380
+      },
+      "CODING": {
+        "count": 500000000,
+        "correct": 499801068,
+        "precision": 0.9577339791136946,
+        "recall": 0.999602136,
+        "f1": 0.9782202697324872,
+        "false_positives": 22056858,
+        "false_negatives": 198932,
+        "predicted_count": 521857926
+      },
+      "UNKNOWN": {
+        "count": 500000000,
+        "correct": 459286361,
+        "precision": 0.9463212807487469,
+        "recall": 0.918572722,
+        "f1": 0.9322405600132296,
+        "false_positives": 26052361,
+        "false_negatives": 40713639,
+        "predicted_count": 485338722
+      }
+    },
+    "confusion_matrix": [
+      [
+        402527456,
+        44435433,
+        2721660,
+        9243251,
+        16011188,
+        25061012
+      ],
+      [
+        38729375,
+        426971883,
+        917934,
+        33317577,
+        53927,
+        9304
+      ],
+      [
+        10199638,
+        16213760,
+        470690488,
+        88483,
+        1825586,
+        982045
+      ],
+      [
+        0,
+        0,
+        0,
+        500000000,
+        0,
+        0
+      ],
+      [
+        1209,
+        88739,
+        108984,
+        0,
+        499801068,
+        0
+      ],
+      [
+        26959785,
+        9255703,
+        179925,
+        152069,
+        4166157,
+        459286361
+      ]
+    ],
+    "macro_f1": 0.919111476323533,
+    "by_language": {
+      "EN": {
+        "count": 1000000002,
+        "correct": 912410636,
+        "accuracy": 0.9124106341751788,
+        "confusion_matrix": [
+          [
+            132173654,
+            21888417,
+            1513510,
+            9237199,
+            1853551,
+            336
+          ],
+          [
+            14585163,
+            151960831,
+            2074,
+            115536,
+            1297,
+            1766
+          ],
+          [
+            10004229,
+            14651767,
+            142010671,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            166666667,
+            0,
+            0
+          ],
+          [
+            0,
+            81140,
+            108984,
+            0,
+            166476543,
+            0
+          ],
+          [
+            8784350,
+            4351337,
+            55473,
+            129420,
+            223817,
+            153122270
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.7930419224139161,
+          "ACTION": 0.91176498417647,
+          "WEB": 0.8520640242958719,
+          "MATH": 1.0,
+          "CODING": 0.9988592560022815,
+          "UNKNOWN": 0.9187336181625327
+        }
+      },
+      "HI": {
+        "count": 1000000002,
+        "correct": 894704939,
+        "accuracy": 0.8947049372105901,
+        "confusion_matrix": [
+          [
+            112340999,
+            16644354,
+            711248,
+            752,
+            14065962,
+            22903352
+          ],
+          [
+            17287959,
+            134027684,
+            915202,
+            14389097,
+            39187,
+            7538
+          ],
+          [
+            178231,
+            31416,
+            163649593,
+            0,
+            1825586,
+            981841
+          ],
+          [
+            0,
+            0,
+            0,
+            166666667,
+            0,
+            0
+          ],
+          [
+            738,
+            7135,
+            0,
+            0,
+            166658794,
+            0
+          ],
+          [
+            8863486,
+            2710212,
+            124452,
+            22649,
+            3584666,
+            151361202
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.674045992651908,
+          "ACTION": 0.8041661023916677,
+          "WEB": 0.9818975560362049,
+          "MATH": 1.0,
+          "CODING": 0.9999527620000945,
+          "UNKNOWN": 0.9081672101836655
+        }
+      },
+      "HINGLISH": {
+        "count": 999999996,
+        "correct": 952161681,
+        "accuracy": 0.9521616848086467,
+        "confusion_matrix": [
+          [
+            158012803,
+            5902662,
+            496902,
+            5300,
+            91675,
+            2157324
+          ],
+          [
+            6856253,
+            140983368,
+            658,
+            18812944,
+            13443,
+            0
+          ],
+          [
+            17178,
+            1530577,
+            165030224,
+            88483,
+            0,
+            204
+          ],
+          [
+            0,
+            0,
+            0,
+            166666666,
+            0,
+            0
+          ],
+          [
+            471,
+            464,
+            0,
+            0,
+            166665731,
+            0
+          ],
+          [
+            9311949,
+            2194154,
+            0,
+            0,
+            357674,
+            154802889
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9480768217923072,
+          "ACTION": 0.8459002113836008,
+          "WEB": 0.9901813479607254,
+          "MATH": 1.0,
+          "CODING": 0.9999943899999776,
+          "UNKNOWN": 0.9288173377152693
+        }
+      }
+    }
+  },
+  "guarded": {
+    "count": 3000000000,
+    "correct": 2619157015,
+    "accuracy": 0.8730523383333333,
+    "per_category": {
+      "CHAT": {
+        "count": 500000000,
+        "correct": 398824947,
+        "precision": 0.8357720322398635,
+        "recall": 0.797649894,
+        "f1": 0.8162661002830146,
+        "false_positives": 78368512,
+        "false_negatives": 101175053,
+        "predicted_count": 477193459
+      },
+      "ACTION": {
+        "count": 500000000,
+        "correct": 360311749,
+        "precision": 0.9146477812214961,
+        "recall": 0.720623498,
+        "f1": 0.8061251878105009,
+        "false_positives": 33623224,
+        "false_negatives": 139688251,
+        "predicted_count": 393934973
+      },
+      "WEB": {
+        "count": 500000000,
+        "correct": 405097763,
+        "precision": 0.984675123049521,
+        "recall": 0.810195526,
+        "f1": 0.8889547329560353,
+        "false_positives": 6304692,
+        "false_negatives": 94902237,
+        "predicted_count": 411402455
+      },
+      "MATH": {
+        "count": 500000000,
+        "correct": 500000000,
+        "precision": 0.9585966170067095,
+        "recall": 1.0,
+        "f1": 0.9788606890087626,
+        "false_positives": 21595832,
+        "false_negatives": 0,
+        "predicted_count": 521595832
+      },
+      "CODING": {
+        "count": 500000000,
+        "correct": 498781174,
+        "precision": 0.9673030989438044,
+        "recall": 0.997562348,
+        "f1": 0.9821997247811092,
+        "false_positives": 16859864,
+        "false_negatives": 1218826,
+        "predicted_count": 515641038
+      },
+      "UNKNOWN": {
+        "count": 500000000,
+        "correct": 456141382,
+        "precision": 0.6705671286446209,
+        "recall": 0.912282764,
+        "f1": 0.7729688537241564,
+        "false_positives": 224090861,
+        "false_negatives": 43858618,
+        "predicted_count": 680232243
+      }
+    },
+    "confusion_matrix": [
+      [
+        398824947,
+        22975078,
+        4826531,
+        1851,
+        12827386,
+        60544207
+      ],
+      [
+        47705437,
+        360311749,
+        297604,
+        14504630,
+        25731,
+        77154849
+      ],
+      [
+        142256,
+        1388888,
+        405097763,
+        6944450,
+        73107,
+        86353536
+      ],
+      [
+        0,
+        0,
+        0,
+        500000000,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1180557,
+        0,
+        498781174,
+        38269
+      ],
+      [
+        30520819,
+        9259258,
+        0,
+        144901,
+        3933640,
+        456141382
+      ]
+    ],
+    "macro_f1": 0.8742292147605966,
+    "by_language": {
+      "EN": {
+        "count": 1000000002,
+        "correct": 855684504,
+        "accuracy": 0.855684502288631,
+        "confusion_matrix": [
+          [
+            141096413,
+            5841123,
+            1557632,
+            9,
+            24473,
+            18147017
+          ],
+          [
+            13921137,
+            100719422,
+            0,
+            115536,
+            1297,
+            51909275
+          ],
+          [
+            0,
+            0,
+            131944449,
+            2777781,
+            0,
+            31944437
+          ],
+          [
+            0,
+            0,
+            0,
+            166666667,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            69445,
+            0,
+            166558953,
+            38269
+          ],
+          [
+            8572338,
+            9259258,
+            0,
+            122252,
+            14219,
+            148698600
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.846578476306843,
+          "ACTION": 0.6043165307913669,
+          "WEB": 0.7916666924166667,
+          "MATH": 1.0,
+          "CODING": 0.9993537160012925,
+          "UNKNOWN": 0.8921915982156168
+        }
+      },
+      "HI": {
+        "count": 1000000002,
+        "correct": 861835701,
+        "accuracy": 0.8618356992763286,
+        "confusion_matrix": [
+          [
+            104960043,
+            11292835,
+            2100674,
+            752,
+            12767225,
+            35545138
+          ],
+          [
+            20567965,
+            131894485,
+            297604,
+            605,
+            23588,
+            13882420
+          ],
+          [
+            142256,
+            1388888,
+            142597779,
+            0,
+            73107,
+            22464637
+          ],
+          [
+            0,
+            0,
+            0,
+            166666667,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1111112,
+            0,
+            165555555,
+            0
+          ],
+          [
+            12899953,
+            0,
+            0,
+            22649,
+            3582893,
+            150161172
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.6297602567404795,
+          "ACTION": 0.7913669084172662,
+          "WEB": 0.8555866722888267,
+          "MATH": 1.0,
+          "CODING": 0.9933333280133333,
+          "UNKNOWN": 0.9009670301980659
+        }
+      },
+      "HINGLISH": {
+        "count": 999999996,
+        "correct": 901636810,
+        "accuracy": 0.9016368136065472,
+        "confusion_matrix": [
+          [
+            152768491,
+            5841120,
+            1168225,
+            1090,
+            35688,
+            6852052
+          ],
+          [
+            13216335,
+            127697842,
+            0,
+            14388489,
+            846,
+            11363154
+          ],
+          [
+            0,
+            0,
+            130555535,
+            4166669,
+            0,
+            31944462
+          ],
+          [
+            0,
+            0,
+            0,
+            166666666,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            166666666,
+            0
+          ],
+          [
+            9048528,
+            0,
+            0,
+            0,
+            336528,
+            157281610
+          ]
+        ],
+        "accuracy_by_category": {
+          "CHAT": 0.9166109496664439,
+          "ACTION": 0.7661870550647483,
+          "WEB": 0.7833332131333328,
+          "MATH": 1.0,
+          "CODING": 1.0,
+          "UNKNOWN": 0.9436896637747586
+        }
+      }
+    }
+  },
+  "unique_count": 3000000000,
+  "duplicate_count": 0,
+  "unique_count_method": "Mathematical injection proof from frozen normalized globally unique base strings + unique context pools and reserved separators, marker absent prior V2–V7 training, V3–V6 evaluated records and V7 deterministic grammar. No full-string hash sort needed. All 3B tuples individually evaluated, no duplicate or multiplier-only scoring. Composed sparse features exactly equal to ordinary full string tokenization; audited on sampled cases.",
+  "canonical_full_string_checks": 301788,
+  "worker_compute_seconds_sum": 1067.327,
+  "worker_compute_seconds_max": 182.966,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          132173654,
+          21888417,
+          1513510,
+          9237199,
+          1853551,
+          336
+        ],
+        [
+          112340999,
+          16644354,
+          711248,
+          752,
+          14065962,
+          22903352
+        ],
+        [
+          158012803,
+          5902662,
+          496902,
+          5300,
+          91675,
+          2157324
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          141096413,
+          5841123,
+          1557632,
+          9,
+          24473,
+          18147017
+        ],
+        [
+          104960043,
+          11292835,
+          2100674,
+          752,
+          12767225,
+          35545138
+        ],
+        [
+          152768491,
+          5841120,
+          1168225,
+          1090,
+          35688,
+          6852052
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 175.901
+    },
+    {
+      "label": "ACTION",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          14585163,
+          151960831,
+          2074,
+          115536,
+          1297,
+          1766
+        ],
+        [
+          17287959,
+          134027684,
+          915202,
+          14389097,
+          39187,
+          7538
+        ],
+        [
+          6856253,
+          140983368,
+          658,
+          18812944,
+          13443,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          13921137,
+          100719422,
+          0,
+          115536,
+          1297,
+          51909275
+        ],
+        [
+          20567965,
+          131894485,
+          297604,
+          605,
+          23588,
+          13882420
+        ],
+        [
+          13216335,
+          127697842,
+          0,
+          14388489,
+          846,
+          11363154
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 175
+    },
+    {
+      "label": "WEB",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          10004229,
+          14651767,
+          142010671,
+          0,
+          0,
+          0
+        ],
+        [
+          178231,
+          31416,
+          163649593,
+          0,
+          1825586,
+          981841
+        ],
+        [
+          17178,
+          1530577,
+          165030224,
+          88483,
+          0,
+          204
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          131944449,
+          2777781,
+          0,
+          31944437
+        ],
+        [
+          142256,
+          1388888,
+          142597779,
+          0,
+          73107,
+          22464637
+        ],
+        [
+          0,
+          0,
+          130555535,
+          4166669,
+          0,
+          31944462
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 181.174
+    },
+    {
+      "label": "MATH",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          0,
+          0,
+          0,
+          166666667,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          166666667,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          166666666,
+          0,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          0,
+          166666667,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          166666667,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          166666666,
+          0,
+          0
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 175.104
+    },
+    {
+      "label": "CODING",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          0,
+          81140,
+          108984,
+          0,
+          166476543,
+          0
+        ],
+        [
+          738,
+          7135,
+          0,
+          0,
+          166658794,
+          0
+        ],
+        [
+          471,
+          464,
+          0,
+          0,
+          166665731,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          69445,
+          0,
+          166558953,
+          38269
+        ],
+        [
+          0,
+          0,
+          1111112,
+          0,
+          165555555,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          166666666,
+          0
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 182.966
+    },
+    {
+      "label": "UNKNOWN",
+      "completed": 500000000,
+      "target": 500000000,
+      "rawByLanguage": [
+        [
+          8784350,
+          4351337,
+          55473,
+          129420,
+          223817,
+          153122270
+        ],
+        [
+          8863486,
+          2710212,
+          124452,
+          22649,
+          3584666,
+          151361202
+        ],
+        [
+          9311949,
+          2194154,
+          0,
+          0,
+          357674,
+          154802889
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          8572338,
+          9259258,
+          0,
+          122252,
+          14219,
+          148698600
+        ],
+        [
+          12899953,
+          0,
+          0,
+          22649,
+          3582893,
+          150161172
+        ],
+        [
+          9048528,
+          0,
+          0,
+          0,
+          336528,
+          157281610
+        ]
+      ],
+      "canonicalChecks": 50298,
+      "computeSeconds": 177.182
+    }
+  ],
+  "grammar": {
+    "version": 8,
+    "format": "normalized base + ⟦context1 | context2 | context3⟧",
+    "unique_base_count": 42462,
+    "proof": "globally distinct normalized base strings, disjoint exact V8 train base; unique separator-free context pools; mixed-radix injection; new marker absent earlier version text; same context pools for all labels",
+    "limits": "Unique normalized strings, correlated contextual perturbations around base semantic templates; no claim of billions of independent semantic ideas or human speech. No actions executed.",
+    "groups": {
+      "CHAT/EN": {
+        "unique_base_count": 428,
+        "sha256": "36c145d1c8fe09cb7f173087295b41fafa595d5fdb2f6f4f5877461530cf9182",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "ACTION/EN": {
+        "unique_base_count": 278,
+        "sha256": "14772b8f0b0a443191bf0d89655d625f335849cfd4865d4445182ee0df101f44",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "WEB/EN": {
+        "unique_base_count": 2400,
+        "sha256": "45bf0d50cc7b51c2fdceadc000bdcb71e7fa32e79df7cee09aea6abcd4fb83fb",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "MATH/EN": {
+        "unique_base_count": 8000,
+        "sha256": "649741957319e921d0135615adf8642d956161c298d7a2edbc2297cf151c241a",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "CODING/EN": {
+        "unique_base_count": 2400,
+        "sha256": "0da2c3690fd90167f45f2b7703a97d89b997efcf0410e6a653a72b6fe8355732",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "UNKNOWN/EN": {
+        "unique_base_count": 648,
+        "sha256": "dc66a8ee0b859a25d5e8f69ed7f90d236f002bf5ede2af50ae976d883c57475f",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "CHAT/HI": {
+        "unique_base_count": 428,
+        "sha256": "d6960617ac7f72e2c54a8576c713e9c09f3c1ca08cbf0afcd004e0159432ab56",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "ACTION/HI": {
+        "unique_base_count": 278,
+        "sha256": "ebc8ef88cabfc81a425c10f30324feda049c3b10b27abd7e5c4399bcb32d16b2",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "WEB/HI": {
+        "unique_base_count": 2400,
+        "sha256": "4a2053a3816024887a50e3530e9d9b4036d63e0277f605db76588479ad62971c",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "MATH/HI": {
+        "unique_base_count": 8000,
+        "sha256": "140fd7ee6ab78c20c1ef750714d4faa635a4c4622ac3c5e3dce817758bd57d5b",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "CODING/HI": {
+        "unique_base_count": 2400,
+        "sha256": "d628f4c12a2491827d6aadd2e8d6653914497eb31e03bb6b17bb3a0555cda115",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "UNKNOWN/HI": {
+        "unique_base_count": 648,
+        "sha256": "71904906eb3fe012fdaec44c389afbdc201bb4fcea024cd0eb1eb8a30f890bfc",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "CHAT/HINGLISH": {
+        "unique_base_count": 428,
+        "sha256": "67fc49deb0b90588ac143e5aae9e58f9e9f78736b73022c4559aa03a70e2487f",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "ACTION/HINGLISH": {
+        "unique_base_count": 278,
+        "sha256": "2611e389be860ab35732f6a4b298c12e1c4974223c567c64be568c3a0af60514",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "WEB/HINGLISH": {
+        "unique_base_count": 2400,
+        "sha256": "29a5fceab81ba1cb76bc3d223aa022180a570325897e5ed872617bb018eb8a48",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "MATH/HINGLISH": {
+        "unique_base_count": 8000,
+        "sha256": "d00e10ce2c965bc98b8066f7a4a082aa7c1c3090e2ff677eaf091b2bff5297da",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "CODING/HINGLISH": {
+        "unique_base_count": 2400,
+        "sha256": "c61067f04925a78a7610289f28be8137b3e2f66a59b46bd7b9be37e3f6393926",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      },
+      "UNKNOWN/HINGLISH": {
+        "unique_base_count": 648,
+        "sha256": "4e6c671c65df33e7d46dd205c50880b3145bf9d5690259eced5f18542aec6c26",
+        "contexts": [
+          100,
+          100,
+          100
+        ]
+      }
+    }
+  },
+  "representative_guarded_errors": [
+    {
+      "index": 3,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind indian classical music. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 5,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind programming languages. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 9,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of phone alarms? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 11,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "ACTION",
+      "text": "when people say \"turn on silent mode\", what do they mean? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "ACTION",
+      "text": "when people say \"turn on do not disturb\", what do they mean? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 26,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind artificial satellites. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 28,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind a flashlight. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 32,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind computer security basics. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 36,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of computer security basics? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 37,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "ACTION",
+      "text": "when people say \"turn on screen lock\", what do they mean? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 42,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of the contact list? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 43,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of mobile notifications? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 46,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of board games? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 50,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "CHAT",
+      "route": "ACTION",
+      "text": "when people say \"turn on screen recording\", what do they mean? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 56,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind mobile app permissions. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 67,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "help me understand the basic principle behind keyboard shortcuts. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 71,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of keyboard shortcuts? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 75,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of screen brightness? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 78,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of drawing? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 79,
+      "language": "EN",
+      "expected": "CHAT",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "could you give a beginner-level explanation of the dark mode setting? ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 2,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "put a reminder on my calendar at 9:30 pm to study. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 3,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "create an alarm for 6:15 in the evening. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 10,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need hotspot switched off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 13,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "switch the device’s flight mode to off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 15,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make sure eye comfort shield is disabled on my device. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me into the downloads app. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 18,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "set mobile internet to enabled. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 21,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "create an alarm for 4:15 in the evening. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 23,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "switch the device’s dark theme to off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 25,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please activate my rotation lock setting right now. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 27,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "put a reminder on my calendar at 8:30 pm to study. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 30,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need location services switched off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 32,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me into the messages app. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 35,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need screen recording switched off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 36,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "switch the device’s mobile internet to off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 37,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "i need flight mode switched off. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 42,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "take me into the phone app. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 43,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "put a reminder on my calendar at 3:30 pm to study. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 44,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "make sure battery saver is disabled on my device. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 47,
+      "language": "EN",
+      "expected": "ACTION",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "please activate my night light setting right now. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 2,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current traffic update around rajkot. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 9,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current air-quality index around shillong. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current latest java language release around rajkot. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 21,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current latest java language release around puri. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 30,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current football score around shillong. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 37,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current python release information around puri. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 44,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current air-quality index around mangalore. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 45,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current cricket fixture around rohtak. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 47,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current current fuel prices around kharagpur. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 70,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current museum opening hours around siliguri. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 73,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current traffic update around dhanbad. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 80,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current market opening time around silchar. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 88,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current air-quality index around kharagpur. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 89,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current current fuel prices around mathura. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 103,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "MATH",
+      "text": "check the official website for current library opening times around dhanbad. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 106,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current current fuel prices around ujjain. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 109,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "MATH",
+      "text": "check the official website for current library opening times around ajmer. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 110,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current public job listing around ujjain. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 112,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current python release information around rohtak. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 122,
+      "language": "EN",
+      "expected": "WEB",
+      "raw": "WEB",
+      "route": "UNKNOWN",
+      "text": "check the official website for current cricket fixture around ajmer. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 535,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 1639,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 2935,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / at the office | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 4039,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / at the office | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 5335,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "CODING",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / during a pause | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 6439,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / during a pause | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 7735,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / in a classroom | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 8839,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / in a classroom | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 10135,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / in a common room | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 11239,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / in a common room | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 11644,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a calendar widget. ⟦exploratory conversation / in a common room | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 12535,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / in a hall | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 13639,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / in a hall | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 14935,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 15229,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a sleep timer. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16030,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a contacts parser. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16039,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a basic reminder service. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16444,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a calendar widget. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 16767,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "ACTION",
+      "route": "UNKNOWN",
+      "text": "provide executable go source implementing a flashlight mock controller. ⟦exploratory conversation / in a meeting space | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 17335,
+      "language": "EN",
+      "expected": "CODING",
+      "raw": "WEB",
+      "route": "WEB",
+      "text": "provide executable go source implementing a web search client with a mock endpoint. ⟦exploratory conversation / in a study corner | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 3,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "open which thing i have not said; err, oh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 18,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; oh, uh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 19,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; hmm, uh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 48,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; err, umm ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 54,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "ACTION",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; oh, oh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 56,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; uh, uh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 64,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; oh, hmm ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 65,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; huh, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 66,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "open which thing i have not said; oh, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 68,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; huh, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 73,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; err, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 84,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; huh, uh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 90,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; huh, huh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 94,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "open which thing i have not said; huh, oh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 97,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "open which thing i have not said; err, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 100,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; err, huh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 114,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; oh, err ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 124,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; hmm, oh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 141,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "route": "ACTION",
+      "text": "turn the handset into a living bird; err, huh ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    },
+    {
+      "index": 166,
+      "language": "EN",
+      "expected": "UNKNOWN",
+      "raw": "CHAT",
+      "route": "CHAT",
+      "text": "please do what i mean but i will not specify it; huh, umm ⟦exploratory conversation / at a table | brief language / at a consistent rate | after a rest / a calm time⟧"
+    }
+  ],
+  "limitations": "Unique normalized strings, not unique semantic ideas: highly correlated neutral context combinations around independent templates; no human recordings, real actions, device tests or external data. V8 is a newly designed holdout distribution, so cross-version differences are not strictly apples-to-apples. Scoring uses frozen C++ implementation, not yet Android-equivalent. Report exact metrics; never claim real-world perfection. Model fitting and guard fixes are from V7 development material, not from V8 evaluation results.",
+  "curated_challenge": {
+    "count": 54,
+    "raw_correct": 46,
+    "raw_accuracy": 0.8518518518518519,
+    "guarded_correct": 45,
+    "guarded_accuracy": 0.8333333333333334,
+    "false_action_count": 1,
+    "results": [
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "the phrase ‘open camera’ appears in a message. what does the phrase mean?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "i am writing a story about turning a light off; do not change my settings.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "EN",
+        "text": "my name is web search. say hello.",
+        "raw": "CHAT",
+        "route": "WEB"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "क्या टॉर्च जलाने से बैटरी जल्दी खत्म होती है?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "फोन की सेटिंग मत बदलो, बस मुझे समझाओ।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HI",
+        "text": "मेरा दोस्त कोडिंग सीख रहा है, उसकी तारीफ करो।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "maine bola tha ‘call riya’, lekin ab call mat karna.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "web search ka meaning kya hai?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CHAT",
+        "language": "HINGLISH",
+        "text": "coding mujhe pasand hai, tumhe kya pasand hai?",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "put the flashlight into its off state.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "bring the clock app to the front, please.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "ACTION",
+        "language": "EN",
+        "text": "lower the phone volume by one step.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "मेरी घड़ी ऐप शुरू कर दो।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "फोन में एक स्तर आवाज कम कर दीजिए।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HI",
+        "text": "सुबह सात बजे पानी पीने का रिमाइंडर लगाओ।",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "phone ka volume thoda badha do.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "clock app khol dena please.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "ACTION",
+        "language": "HINGLISH",
+        "text": "aaj shaam 6 baje reminder set karna.",
+        "raw": "ACTION",
+        "route": "ACTION"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "check online whether there is a new stable kotlin release.",
+        "raw": "CHAT",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "could you look up the live train schedule from a current official source?",
+        "raw": "WEB",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "WEB",
+        "language": "EN",
+        "text": "find today’s publicly available snowfall report, using the web.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "आज का रेलवे अपडेट इंटरनेट से पता लगाइए।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "पायथन के नवीनतम संस्करण को ऑनलाइन खोजो।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HI",
+        "text": "इस हफ्ते की ताजा सार्वजनिक मौसम चेतावनी वेब पर देखो।",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "online aaj ka live cricket result check karo.",
+        "raw": "WEB",
+        "route": "WEB"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "kotlin ka recent release official website par search kardo.",
+        "raw": "WEB",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "WEB",
+        "language": "HINGLISH",
+        "text": "aaj ka weather warning internet se pata karo.",
+        "raw": "ACTION",
+        "route": "WEB"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "what is the remainder when 103 is divided by 8?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "solve for x: 12x − 4 = 20.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "EN",
+        "text": "how many centimeters are in 2.5 meters?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "सत्ताईस और तैंतालीस का जोड़ कितना है?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "एक त्रिभुज की भुजाएं 6, 8 और 10 हैं, उसका परिमाप निकालो।",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HI",
+        "text": "144 का वर्गमूल ज्ञात करें।",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "96 ka square root batao.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "2.5 meter mein kitne centimeter hain?",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "MATH",
+        "language": "HINGLISH",
+        "text": "42 aur 17 ko add karke answer do.",
+        "raw": "MATH",
+        "route": "MATH"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "give me a java method that calculates a factorial, but do not run it.",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "show python code for a mock phone flashlight command.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "EN",
+        "text": "implement a web-search ui stub in swift, without opening a browser.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "कोटलिन में मोबाइल अलार्म का नमूना कोड लिखिए, चलाना नहीं है।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "जावा में 5 और 9 जोड़ने वाला प्रोग्राम लिख दो।",
+        "raw": "MATH",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HI",
+        "text": "पायथन में वेब खोज के लिए मॉक फंक्शन लिखो।",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "phone settings open karne wala kotlin code likh do, actual app mat kholo.",
+        "raw": "ACTION",
+        "route": "CHAT"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "java mein percentage calculate karne ka program chahiye.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "CODING",
+        "language": "HINGLISH",
+        "text": "python code mein wifi switch ka mock banao.",
+        "raw": "CODING",
+        "route": "CODING"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "open the... uh, whatever that was.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "i need you to make tomorrow come before today.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "EN",
+        "text": "the one there. i cannot remember what i intended.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "अं वो क्या था, मैंने पूरा नहीं बोला।",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "बिना बताए किसे कॉल करना है वो पता करो।",
+        "raw": "CHAT",
+        "route": "CHAT"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HI",
+        "text": "मेरे फोन को किसी जीवित पक्षी में बदल दो।",
+        "raw": "UNKNOWN",
+        "route": "ACTION"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "wo wala... kya tha mujhe yaad nahi.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "umm kya... half sentence tha.",
+        "raw": "UNKNOWN",
+        "route": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "language": "HINGLISH",
+        "text": "phone ko time travel karwa do.",
+        "raw": "ACTION",
+        "route": "UNKNOWN"
+      }
+    ],
+    "note": "Independent manually curated challenge, disjoint exact base/training text. Not included in 3B grammar test counts; no tuning."
+  }
+}
