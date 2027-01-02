@@ -1,14 +1,16 @@
-# Decision Tree 6BR
+# Decision Tree 5BR V11 | historical 6BR V10
 
-**Atisundar Singh | Versioned research: V11 and historical V10** — formerly Decision Tree 5BR.
+**Atisundar Singh | Versioned research: V11 and historical V10** — the existing repository URL is retained.
 
 ## Latest version: V11
 
 [Decision Tree 5BR V11](versions/V11/README.md) introduces five class outputs and an independent binary ACTION-risk head. Its 15-billion-string synthetic benchmark measured 96.68552432% raw and 94.07748784% guarded accuracy. It is not a real-world safety validation. V10 below remains preserved as the historical six-class research version.
 
-An experimental multilingual intent router for **CHAT, ACTION, WEB, MATH, CODING and UNKNOWN**. It selects a specialist route rather than producing answers or executing phone actions; UNKNOWN is a rejection outcome. Intended for Hindi, English and Hinglish assistant workflows.
+## Historical V10 architecture
 
-The project name describes six routing outcomes. The final estimator is not a literal decision-tree algorithm or billion-parameter language model: it uses a linear SVC over binary word/bigram and Unicode character features, a separate binary ACTION safety head, and calibrated capability/negation/quotation checks.
+V10 was an experimental multilingual intent router for **CHAT, ACTION, WEB, MATH, CODING and UNKNOWN**. It selects a specialist route rather than producing answers or executing phone actions; UNKNOWN is a rejection outcome. Intended for Hindi, English and Hinglish assistant workflows.
+
+The historical V10 name describes six routing outcomes. The final estimator is not a literal decision-tree algorithm or billion-parameter language model: it uses a linear SVC over binary word/bigram and Unicode character features, a separate binary ACTION safety head, and calibrated capability/negation/quotation checks.
 
 ## Historical final cloud benchmark (V10)
 
