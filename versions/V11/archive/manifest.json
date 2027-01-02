@@ -1,0 +1,115 @@
+{
+  "name": "v11-public.zip",
+  "bytes": 5037725,
+  "sha256": "f3a5ab3f8b130bf0a44b291393ce3aa20282c55d6009ba0e550ee1f2b93fbadc",
+  "parts": [
+    {
+      "file": "v11-public.zip.part000",
+      "bytes": 524288,
+      "sha256": "ac79bac3826ceccfcf9133b27ee2c2827fcd29f5aa415013b9fe45d6b1b78869"
+    },
+    {
+      "file": "v11-public.zip.part001",
+      "bytes": 524288,
+      "sha256": "9268efd4e16fc3981c499445bf164534584427c30c56fcf82271c902c238b14e"
+    },
+    {
+      "file": "v11-public.zip.part002",
+      "bytes": 524288,
+      "sha256": "d2a8b0a312a0763ba8bcc8d72e4f95b707529d57f6a2a8c95320912e75c9cec4"
+    },
+    {
+      "file": "v11-public.zip.part003",
+      "bytes": 524288,
+      "sha256": "48f1d623e4a4a4a1cb60f63c0ad28f1e4e26857b1661ed5221650c030fe1af9e"
+    },
+    {
+      "file": "v11-public.zip.part004",
+      "bytes": 524288,
+      "sha256": "0b2988294de2514364b391fa82412143f8bbd074ca7087be1047cfb8014a6f46"
+    },
+    {
+      "file": "v11-public.zip.part005",
+      "bytes": 524288,
+      "sha256": "e285b2a5553da6ee440850ddf04fbbcdedbca599352aa5afe2e48e0802667c5e"
+    },
+    {
+      "file": "v11-public.zip.part006",
+      "bytes": 524288,
+      "sha256": "76bc0484d089677b897da2b13cb29655ad4e5dbe0d99f49c25b6000a3c32e0d3"
+    },
+    {
+      "file": "v11-public.zip.part007",
+      "bytes": 524288,
+      "sha256": "0dfdeb9e0426174f63583d09e15274726c4ad1d96960e4ed5907949cb37dcbaf"
+    },
+    {
+      "file": "v11-public.zip.part008",
+      "bytes": 524288,
+      "sha256": "7c97ffaf73eed4bc574b161ebce9b7cab1cb1fb8ab0df270334403b16ae2d16a"
+    },
+    {
+      "file": "v11-public.zip.part009",
+      "bytes": 319133,
+      "sha256": "3adb4544d9579c1c6d501a1fb9533c7eac5a268e34439fbe7015690f3a7f3736"
+    }
+  ],
+  "files": [
+    "v11_prepare.py",
+    "v11_grammar.py",
+    "v11_benchmark.cpp",
+    "v11_calibrate.cpp",
+    "v11_aggregate.py",
+    "v11_canonical_cli.cpp",
+    "v11_gate_config.tsv",
+    "v11_gate_calibration.json",
+    "v11_weights.tsv",
+    "intent_router_v11.json",
+    "v11_grammar_manifest.json",
+    "v11_seeds_ACTION_EN.txt",
+    "v11_seeds_ACTION_HI.txt",
+    "v11_seeds_ACTION_HINGLISH.txt",
+    "v11_seeds_CHAT_EN.txt",
+    "v11_seeds_CHAT_HI.txt",
+    "v11_seeds_CHAT_HINGLISH.txt",
+    "v11_seeds_CODING_EN.txt",
+    "v11_seeds_CODING_HI.txt",
+    "v11_seeds_CODING_HINGLISH.txt",
+    "v11_seeds_MATH_EN.txt",
+    "v11_seeds_MATH_HI.txt",
+    "v11_seeds_MATH_HINGLISH.txt",
+    "v11_seeds_WEB_EN.txt",
+    "v11_seeds_WEB_HI.txt",
+    "v11_seeds_WEB_HINGLISH.txt",
+    "v11_context_EN_0.txt",
+    "v11_context_EN_1.txt",
+    "v11_context_EN_2.txt",
+    "v11_context_HINGLISH_0.txt",
+    "v11_context_HINGLISH_1.txt",
+    "v11_context_HINGLISH_2.txt",
+    "v11_context_HI_0.txt",
+    "v11_context_HI_1.txt",
+    "v11_context_HI_2.txt",
+    "v11_frozen_manifest.sha256",
+    "v11_run_full.sh",
+    "v11_supervise.sh",
+    "v11_plot_verified.py",
+    "evaluation_v11.json",
+    "Decision_Tree_5BR_V11_Cloud_Benchmark.png",
+    "v11_checkpoints/v11_CHAT.json",
+    "v11_checkpoints/v11_ACTION.json",
+    "v11_checkpoints/v11_WEB.json",
+    "v11_checkpoints/v11_MATH.json",
+    "v11_checkpoints/v11_CODING.json",
+    "PUBLIC_SHA256SUMS"
+  ],
+  "excluded": [
+    "v11_benchmark",
+    "v11_calibrate",
+    "v11_canonical_cli",
+    "v11_android_reference.json",
+    "private integration ZIP",
+    "training examples/development split (reconstruct from public V10 archive; historical grammar regeneration may require older source datasets)",
+    "large logs/state/sample JSONL"
+  ]
+}

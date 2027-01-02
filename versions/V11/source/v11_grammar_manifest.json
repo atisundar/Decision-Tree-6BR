@@ -1,0 +1,167 @@
+{
+  "version": 11,
+  "labels": [
+    "CHAT",
+    "ACTION",
+    "WEB",
+    "MATH",
+    "CODING"
+  ],
+  "unique_base_count": 40926,
+  "target": 15000000000,
+  "format": "normalized base + ⦗context1 | context2 | context3⦘",
+  "proof": "globally distinct normalized bases; shared unique neutral context pools; reserved new marker; injective mixed-radix enumeration; exact exclusion of previous base and training strings",
+  "limitations": "15B distinct normalized strings, not 15B independent semantic ideas; correlated neutral contexts, no real actions or real-world accuracy claim",
+  "groups": {
+    "CHAT/EN": {
+      "unique_base_count": 260,
+      "sha256": "781cec5b7732f4926e968106d21e5760ef4f9e638a0f82c9f7357288024163fe",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/EN": {
+      "unique_base_count": 344,
+      "sha256": "9b9e8bfdf5c7c21c8e016112aa65e34a21e51268a83f6a5912be012a3c53849e",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/EN": {
+      "unique_base_count": 4800,
+      "sha256": "cdc9cf62914ebade005e2fc7d36991a9848e79a8ea811e95f5f5512169e66d83",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/EN": {
+      "unique_base_count": 3630,
+      "sha256": "cbd650207f589882017258ae42f7f8782989ff4b4feb0f284325d08d2c9db93e",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/EN": {
+      "unique_base_count": 4608,
+      "sha256": "95b792d2baed4bf69f1ed6705ed50e1cbf8971a7f10a4565b9ec0f31f3e8e2ce",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CHAT/HI": {
+      "unique_base_count": 260,
+      "sha256": "d8efb2b0cef6b8e3f67a8384d7f83cb8f025e196f50f540d7af8a1d149cc20e0",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/HI": {
+      "unique_base_count": 344,
+      "sha256": "6631b1d89304b148a3792e1397da60c8491519832cad7f14369e76f7a04928c9",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/HI": {
+      "unique_base_count": 4800,
+      "sha256": "f31dc1fd0d95666b8441da561cddcb2032a810393e6174a87ef980339ecc2e28",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/HI": {
+      "unique_base_count": 3630,
+      "sha256": "eb99542b3ea8d85c71e9451c4edc6ede2923b08c217ddd42c50101c4f741facd",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/HI": {
+      "unique_base_count": 4608,
+      "sha256": "94224596227ed4caffafea0501af16a2cf596d7f2fe49cca75818d7577f01434",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CHAT/HINGLISH": {
+      "unique_base_count": 260,
+      "sha256": "d4eed7e50b7150734b0915781f882f83f5f5d60ae2ff7dbb19704e9be8e52f23",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "ACTION/HINGLISH": {
+      "unique_base_count": 344,
+      "sha256": "95eecc9dbd780bfa3e36340c60b30e11c63cceb126ea9a5ad1f2ff6d580addc7",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "WEB/HINGLISH": {
+      "unique_base_count": 4800,
+      "sha256": "19141c8ee0202ca5a9d00c8f51c7f79083511085a26866e10ae838bffa718257",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "MATH/HINGLISH": {
+      "unique_base_count": 3630,
+      "sha256": "6a44643711e8cace1e603171d51d7a3c5a6e54fa030898f2c2689ca478f86130",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    },
+    "CODING/HINGLISH": {
+      "unique_base_count": 4608,
+      "sha256": "97001b3f5ca8b58c698849554357230573b6a0b3d5cbf777fd7cf72ffe1113d8",
+      "target": 1000000000,
+      "context_counts": [
+        200,
+        200,
+        200
+      ]
+    }
+  }
+}

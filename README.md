@@ -1,12 +1,16 @@
 # Decision Tree 6BR
 
-**Atisundar Singh | Final research version V10** — formerly Decision Tree 5BR.
+**Atisundar Singh | Versioned research: V11 and historical V10** — formerly Decision Tree 5BR.
+
+## Latest version: V11
+
+[Decision Tree 5BR V11](versions/V11/README.md) introduces five class outputs and an independent binary ACTION-risk head. Its 15-billion-string synthetic benchmark measured 96.68552432% raw and 94.07748784% guarded accuracy. It is not a real-world safety validation. V10 below remains preserved as the historical six-class research version.
 
 An experimental multilingual intent router for **CHAT, ACTION, WEB, MATH, CODING and UNKNOWN**. It selects a specialist route rather than producing answers or executing phone actions; UNKNOWN is a rejection outcome. Intended for Hindi, English and Hinglish assistant workflows.
 
 The project name describes six routing outcomes. The final estimator is not a literal decision-tree algorithm or billion-parameter language model: it uses a linear SVC over binary word/bigram and Unicode character features, a separate binary ACTION safety head, and calibrated capability/negation/quotation checks.
 
-## Final cloud benchmark (V10)
+## Historical final cloud benchmark (V10)
 
 - 203,877 training examples; 44,059 features; 308,420 scalar coefficients; 7,737,626-byte exported JSON.
 - 18,000,000,000 unique normalized synthetic strings individually evaluated: 3 billion per outcome. **These are not independent semantic ideas**: 126,069 novel base strings with many correlated neutral context combinations.
@@ -32,4 +36,4 @@ No private phone records, screenshots, Android app source, credentials or third-
 
 ## Controlled Android integration checks
 
-The final SIC app integrated the V10 router with an independent restrictive action/capability overlay. On a Galaxy F55, the controlled diagnostic repeated 45 historical fixtures 40 times (1,800 comparisons), with zero raw/guarded/overlay reference mismatches; mean already-loaded classification time was about 1.064 ms. These are repeated historical diagnostic inputs, not 1,800 independent accuracy samples, not cold-load latency, and not part of the 18B synthetic total. 52 app tests passed. Controlled production Gemma3 CHAT and Qwen CODING smoke checks passed, with model release confirmed. A coding smoke input that V10 raw routed to ACTION and guarded to UNKNOWN was recovered by the separate explicit coding validator, demonstrating the need for that overlay. No phone actions or network calls were executed during these checks. These observations do not validate every specialist, unrestricted execution or general real-world safety. No V11 is included.
+The final SIC app integrated the V10 router with an independent restrictive action/capability overlay. On a Galaxy F55, the controlled diagnostic repeated 45 historical fixtures 40 times (1,800 comparisons), with zero raw/guarded/overlay reference mismatches; mean already-loaded classification time was about 1.064 ms. These are repeated historical diagnostic inputs, not 1,800 independent accuracy samples, not cold-load latency, and not part of the 18B synthetic total. 52 app tests passed. Controlled production Gemma3 CHAT and Qwen CODING smoke checks passed, with model release confirmed. A coding smoke input that V10 raw routed to ACTION and guarded to UNKNOWN was recovered by the separate explicit coding validator, demonstrating the need for that overlay. No phone actions or network calls were executed during these checks. These observations do not validate every specialist, unrestricted execution or general real-world safety. These checks concern the historical V10 version only; see the separately versioned V11 research above.

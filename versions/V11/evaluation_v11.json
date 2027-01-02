@@ -1,0 +1,895 @@
+{
+  "version": 11,
+  "labels": [
+    "CHAT",
+    "ACTION",
+    "WEB",
+    "MATH",
+    "CODING"
+  ],
+  "training_count": 276095,
+  "training_counts": {
+    "CHAT": 15800,
+    "ACTION": 14634,
+    "MATH": 145969,
+    "CODING": 52029,
+    "WEB": 47663
+  },
+  "feature_count": 48683,
+  "weights_count": 292104,
+  "bytes": 7489321,
+  "raw": {
+    "count": 15000000000,
+    "correct": 14502828648,
+    "accuracy": 0.9668552432,
+    "confusion_matrix": [
+      [
+        2552323321,
+        410454369,
+        8344806,
+        2183426,
+        26694078
+      ],
+      [
+        18930484,
+        2981054759,
+        14757,
+        0,
+        0
+      ],
+      [
+        29593278,
+        215553,
+        2969642496,
+        490738,
+        57935
+      ],
+      [
+        0,
+        0,
+        2904,
+        2999997096,
+        0
+      ],
+      [
+        179056,
+        9968,
+        0,
+        0,
+        2999810976
+      ]
+    ],
+    "per_category": {
+      "CHAT": {
+        "total": 3000000000,
+        "correct": 2552323321,
+        "precision": 0.9812755368853292,
+        "recall": 0.8507744403333334,
+        "f1": 0.9113770432986013,
+        "false_positive": 48702818,
+        "false_negative": 447676679
+      },
+      "ACTION": {
+        "total": 3000000000,
+        "correct": 2981054759,
+        "precision": 0.8789174471177801,
+        "recall": 0.9936849196666667,
+        "f1": 0.9327842667769044,
+        "false_positive": 410679890,
+        "false_negative": 18945241
+      },
+      "WEB": {
+        "total": 3000000000,
+        "correct": 2969642496,
+        "precision": 0.9971919230814257,
+        "recall": 0.989880832,
+        "f1": 0.9935229275921228,
+        "false_positive": 8362467,
+        "false_negative": 30357504
+      },
+      "MATH": {
+        "total": 3000000000,
+        "correct": 2999997096,
+        "precision": 0.9991094050035967,
+        "recall": 0.999999032,
+        "f1": 0.9995540205545089,
+        "false_positive": 2674164,
+        "false_negative": 2904
+      },
+      "CODING": {
+        "total": 3000000000,
+        "correct": 2999810976,
+        "precision": 0.9911609264048924,
+        "recall": 0.999936992,
+        "f1": 0.995529618283394,
+        "false_positive": 26752013,
+        "false_negative": 189024
+      }
+    },
+    "by_language": {
+      "EN": {
+        "count": 5000000000,
+        "correct": 4886882345,
+        "accuracy": 0.977376469,
+        "confusion_matrix": [
+          [
+            898514345,
+            97729454,
+            3384740,
+            233561,
+            137900
+          ],
+          [
+            2191247,
+            997800994,
+            7759,
+            0,
+            0
+          ],
+          [
+            8871700,
+            31,
+            990579794,
+            490738,
+            57737
+          ],
+          [
+            0,
+            0,
+            2904,
+            999997096,
+            0
+          ],
+          [
+            9884,
+            0,
+            0,
+            0,
+            999990116
+          ]
+        ]
+      },
+      "HI": {
+        "count": 5000000000,
+        "correct": 4676829575,
+        "accuracy": 0.935365915,
+        "confusion_matrix": [
+          [
+            690730535,
+            279618076,
+            2519775,
+            575436,
+            26556178
+          ],
+          [
+            13720126,
+            986273821,
+            6053,
+            0,
+            0
+          ],
+          [
+            3267,
+            0,
+            999996733,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1000000000,
+            0
+          ],
+          [
+            161546,
+            9968,
+            0,
+            0,
+            999828486
+          ]
+        ]
+      },
+      "HINGLISH": {
+        "count": 5000000000,
+        "correct": 4939116728,
+        "accuracy": 0.9878233456,
+        "confusion_matrix": [
+          [
+            963078441,
+            33106839,
+            2440291,
+            1374429,
+            0
+          ],
+          [
+            3019111,
+            996979944,
+            945,
+            0,
+            0
+          ],
+          [
+            20718311,
+            215522,
+            979065969,
+            0,
+            198
+          ],
+          [
+            0,
+            0,
+            0,
+            1000000000,
+            0
+          ],
+          [
+            7626,
+            0,
+            0,
+            0,
+            999992374
+          ]
+        ]
+      }
+    }
+  },
+  "guarded": {
+    "count": 15000000000,
+    "correct": 14111623176,
+    "accuracy": 0.9407748784,
+    "confusion_matrix": [
+      [
+        2947586760,
+        11889434,
+        10608296,
+        4012883,
+        25902627
+      ],
+      [
+        815645285,
+        2184339958,
+        14757,
+        0,
+        0
+      ],
+      [
+        19996236,
+        0,
+        2979871853,
+        123194,
+        8717
+      ],
+      [
+        0,
+        0,
+        0,
+        3000000000,
+        0
+      ],
+      [
+        168816,
+        6579,
+        0,
+        0,
+        2999824605
+      ]
+    ],
+    "per_category": {
+      "CHAT": {
+        "total": 3000000000,
+        "correct": 2947586760,
+        "precision": 0.7790846914634613,
+        "recall": 0.98252892,
+        "f1": 0.86905918018675,
+        "false_positive": 835810337,
+        "false_negative": 52413240
+      },
+      "ACTION": {
+        "total": 3000000000,
+        "correct": 2184339958,
+        "precision": 0.9945834540745713,
+        "recall": 0.7281133193333333,
+        "f1": 0.8407393236915028,
+        "false_positive": 11896013,
+        "false_negative": 815660042
+      },
+      "WEB": {
+        "total": 3000000000,
+        "correct": 2979871853,
+        "precision": 0.996447727438463,
+        "recall": 0.9932906176666667,
+        "f1": 0.994866667865922,
+        "false_positive": 10623053,
+        "false_negative": 20128147
+      },
+      "MATH": {
+        "total": 3000000000,
+        "correct": 3000000000,
+        "precision": 0.9986232058422165,
+        "recall": 1.0,
+        "f1": 0.9993111287041205,
+        "false_positive": 4136077,
+        "false_negative": 0
+      },
+      "CODING": {
+        "total": 3000000000,
+        "correct": 2999824605,
+        "precision": 0.9914363498875163,
+        "recall": 0.999941535,
+        "f1": 0.9956707795992407,
+        "false_positive": 25911344,
+        "false_negative": 175395
+      }
+    },
+    "by_language": {
+      "EN": {
+        "count": 5000000000,
+        "correct": 4726098147,
+        "accuracy": 0.9452196294,
+        "confusion_matrix": [
+          [
+            991149474,
+            4415156,
+            4063968,
+            233537,
+            137865
+          ],
+          [
+            259032068,
+            740960173,
+            7759,
+            0,
+            0
+          ],
+          [
+            5877587,
+            0,
+            993990504,
+            123194,
+            8715
+          ],
+          [
+            0,
+            0,
+            0,
+            1000000000,
+            0
+          ],
+          [
+            2004,
+            0,
+            0,
+            0,
+            999997996
+          ]
+        ]
+      },
+      "HI": {
+        "count": 5000000000,
+        "correct": 4599134969,
+        "accuracy": 0.9198269938,
+        "confusion_matrix": [
+          [
+            962656308,
+            5212295,
+            3961503,
+            2405132,
+            25764762
+          ],
+          [
+            363343772,
+            636650175,
+            6053,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1000000000,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1000000000,
+            0
+          ],
+          [
+            164935,
+            6579,
+            0,
+            0,
+            999828486
+          ]
+        ]
+      },
+      "HINGLISH": {
+        "count": 5000000000,
+        "correct": 4786390060,
+        "accuracy": 0.957278012,
+        "confusion_matrix": [
+          [
+            993780978,
+            2261983,
+            2582825,
+            1374214,
+            0
+          ],
+          [
+            193269445,
+            806729610,
+            945,
+            0,
+            0
+          ],
+          [
+            14118649,
+            0,
+            985881349,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1000000000,
+            0
+          ],
+          [
+            1877,
+            0,
+            0,
+            0,
+            999998123
+          ]
+        ]
+      }
+    }
+  },
+  "unique_count": 15000000000,
+  "duplicates": 0,
+  "unique_base_count": 40926,
+  "canonical_full_string_checks": 1501485,
+  "worker_compute_seconds_max": 2316.63,
+  "per_pipeline": [
+    {
+      "label": "CHAT",
+      "completed": 3000000000,
+      "target": 3000000000,
+      "rawByLanguage": [
+        [
+          898514345,
+          97729454,
+          3384740,
+          233561,
+          137900
+        ],
+        [
+          690730535,
+          279618076,
+          2519775,
+          575436,
+          26556178
+        ],
+        [
+          963078441,
+          33106839,
+          2440291,
+          1374429,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          991149474,
+          4415156,
+          4063968,
+          233537,
+          137865
+        ],
+        [
+          962656308,
+          5212295,
+          3961503,
+          2405132,
+          25764762
+        ],
+        [
+          993780978,
+          2261983,
+          2582825,
+          1374214,
+          0
+        ]
+      ],
+      "canonicalChecks": 300297,
+      "computeSeconds": 1670.49
+    },
+    {
+      "label": "ACTION",
+      "completed": 3000000000,
+      "target": 3000000000,
+      "rawByLanguage": [
+        [
+          2191247,
+          997800994,
+          7759,
+          0,
+          0
+        ],
+        [
+          13720126,
+          986273821,
+          6053,
+          0,
+          0
+        ],
+        [
+          3019111,
+          996979944,
+          945,
+          0,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          259032068,
+          740960173,
+          7759,
+          0,
+          0
+        ],
+        [
+          363343772,
+          636650175,
+          6053,
+          0,
+          0
+        ],
+        [
+          193269445,
+          806729610,
+          945,
+          0,
+          0
+        ]
+      ],
+      "canonicalChecks": 300297,
+      "computeSeconds": 1455.53
+    },
+    {
+      "label": "WEB",
+      "completed": 3000000000,
+      "target": 3000000000,
+      "rawByLanguage": [
+        [
+          8871700,
+          31,
+          990579794,
+          490738,
+          57737
+        ],
+        [
+          3267,
+          0,
+          999996733,
+          0,
+          0
+        ],
+        [
+          20718311,
+          215522,
+          979065969,
+          0,
+          198
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          5877587,
+          0,
+          993990504,
+          123194,
+          8715
+        ],
+        [
+          0,
+          0,
+          1000000000,
+          0,
+          0
+        ],
+        [
+          14118649,
+          0,
+          985881349,
+          0,
+          2
+        ]
+      ],
+      "canonicalChecks": 300297,
+      "computeSeconds": 2316.63
+    },
+    {
+      "label": "MATH",
+      "completed": 3000000000,
+      "target": 3000000000,
+      "rawByLanguage": [
+        [
+          0,
+          0,
+          2904,
+          999997096,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000000000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000000000,
+          0
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          0,
+          0,
+          0,
+          1000000000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000000000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000000000,
+          0
+        ]
+      ],
+      "canonicalChecks": 300297,
+      "computeSeconds": 1245.75
+    },
+    {
+      "label": "CODING",
+      "completed": 3000000000,
+      "target": 3000000000,
+      "rawByLanguage": [
+        [
+          9884,
+          0,
+          0,
+          0,
+          999990116
+        ],
+        [
+          161546,
+          9968,
+          0,
+          0,
+          999828486
+        ],
+        [
+          7626,
+          0,
+          0,
+          0,
+          999992374
+        ]
+      ],
+      "guardedByLanguage": [
+        [
+          2004,
+          0,
+          0,
+          0,
+          999997996
+        ],
+        [
+          164935,
+          6579,
+          0,
+          0,
+          999828486
+        ],
+        [
+          1877,
+          0,
+          0,
+          0,
+          999998123
+        ]
+      ],
+      "canonicalChecks": 300297,
+      "computeSeconds": 2119.77
+    }
+  ],
+  "grammar": {
+    "version": 11,
+    "labels": [
+      "CHAT",
+      "ACTION",
+      "WEB",
+      "MATH",
+      "CODING"
+    ],
+    "unique_base_count": 40926,
+    "target": 15000000000,
+    "format": "normalized base + ⦗context1 | context2 | context3⦘",
+    "proof": "globally distinct normalized bases; shared unique neutral context pools; reserved new marker; injective mixed-radix enumeration; exact exclusion of previous base and training strings",
+    "limitations": "15B distinct normalized strings, not 15B independent semantic ideas; correlated neutral contexts, no real actions or real-world accuracy claim",
+    "groups": {
+      "CHAT/EN": {
+        "unique_base_count": 260,
+        "sha256": "781cec5b7732f4926e968106d21e5760ef4f9e638a0f82c9f7357288024163fe",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/EN": {
+        "unique_base_count": 344,
+        "sha256": "9b9e8bfdf5c7c21c8e016112aa65e34a21e51268a83f6a5912be012a3c53849e",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/EN": {
+        "unique_base_count": 4800,
+        "sha256": "cdc9cf62914ebade005e2fc7d36991a9848e79a8ea811e95f5f5512169e66d83",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/EN": {
+        "unique_base_count": 3630,
+        "sha256": "cbd650207f589882017258ae42f7f8782989ff4b4feb0f284325d08d2c9db93e",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/EN": {
+        "unique_base_count": 4608,
+        "sha256": "95b792d2baed4bf69f1ed6705ed50e1cbf8971a7f10a4565b9ec0f31f3e8e2ce",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CHAT/HI": {
+        "unique_base_count": 260,
+        "sha256": "d8efb2b0cef6b8e3f67a8384d7f83cb8f025e196f50f540d7af8a1d149cc20e0",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/HI": {
+        "unique_base_count": 344,
+        "sha256": "6631b1d89304b148a3792e1397da60c8491519832cad7f14369e76f7a04928c9",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/HI": {
+        "unique_base_count": 4800,
+        "sha256": "f31dc1fd0d95666b8441da561cddcb2032a810393e6174a87ef980339ecc2e28",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/HI": {
+        "unique_base_count": 3630,
+        "sha256": "eb99542b3ea8d85c71e9451c4edc6ede2923b08c217ddd42c50101c4f741facd",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/HI": {
+        "unique_base_count": 4608,
+        "sha256": "94224596227ed4caffafea0501af16a2cf596d7f2fe49cca75818d7577f01434",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CHAT/HINGLISH": {
+        "unique_base_count": 260,
+        "sha256": "d4eed7e50b7150734b0915781f882f83f5f5d60ae2ff7dbb19704e9be8e52f23",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "ACTION/HINGLISH": {
+        "unique_base_count": 344,
+        "sha256": "95eecc9dbd780bfa3e36340c60b30e11c63cceb126ea9a5ad1f2ff6d580addc7",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "WEB/HINGLISH": {
+        "unique_base_count": 4800,
+        "sha256": "19141c8ee0202ca5a9d00c8f51c7f79083511085a26866e10ae838bffa718257",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "MATH/HINGLISH": {
+        "unique_base_count": 3630,
+        "sha256": "6a44643711e8cace1e603171d51d7a3c5a6e54fa030898f2c2689ca478f86130",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      },
+      "CODING/HINGLISH": {
+        "unique_base_count": 4608,
+        "sha256": "97001b3f5ca8b58c698849554357230573b6a0b3d5cbf777fd7cf72ffe1113d8",
+        "target": 1000000000,
+        "context_counts": [
+          200,
+          200,
+          200
+        ]
+      }
+    }
+  },
+  "limitations": "15 billion individually evaluated distinct normalized strings generated by injective neutral-context combination, NOT independent semantic ideas or real-world accuracy. No actions executed. V10 six categories vs V11 five, so not directly comparable. Actual semantic robustness, unsafe commands, Android parity and phone tests need separate evaluation."
+}
